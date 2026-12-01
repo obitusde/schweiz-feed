@@ -5,8 +5,176 @@
     <link>https://script.google.com/macros/s/AKfycbz6SvTID90HKEdEWHahliKtZZxXUkzuV6VOIh6OltxPFDQJ-GQH/exec</link>
     <description>KI-gefilterter Newsfeed aus dem Google Sheet Schweiz</description>
     <language>de</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:30:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:58:40 GMT</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>[Tagesschau Europa] Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen</title>
+      <link>https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html</link>
+      <guid isPermaLink="false">e0503661-1cc3-4295-84a1-8b5f03833244</guid>
+      <description><![CDATA[Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute ist Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen vor Ort. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht komplett.]]></description>
+      <pubDate>Tue, 01 Dec 2026 11:48:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] In La Dôle werden diesen Winter fünf Skilifte stillstehen</title>
+      <link>https://www.20min.ch/fr/story/tele-dole-vd-a-la-dole-cinq-remontees-seront-a-l-arret-cet-hiver-103676854</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/tele-dole-vd-a-la-dole-cinq-remontees-seront-a-l-arret-cet-hiver-103676854</guid>
+      <description><![CDATA[Das Angebot auf den Skipisten von Jura-sur-Léman wird schliesslich eingeschränkt sein. Die Händler sind besorgt über die Folgen nach diesen neuen Enthüllungen.]]></description>
+      <pubDate>Tue, 01 Dec 2026 11:41:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Inflation im Euroraum fällt auf 3,7 Prozent</title>
+      <link>https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html</link>
+      <guid isPermaLink="false">d1d2b09f-c20c-4556-bbe1-a2234944f600</guid>
+      <description><![CDATA[Die Inflation in der Eurozone ist im November gesunken. Trotz eines leichten Rückgangs bleibt die Teuerung hoch und dürfte im Dezember für eine Zinserhöhung der Europäischen Zentralbank sorgen.]]></description>
+      <pubDate>Tue, 01 Dec 2026 11:17:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Wirtschaft] 2300 Jobs weg – Ford stellt Autoproduktion in Deutschland per 2028 ein</title>
+      <link>https://www.srf.ch/news/wirtschaft/2300-jobs-weg-ford-stellt-autoproduktion-in-deutschland-per-2028-ein</link>
+      <guid isPermaLink="false">urn:srf:article:01a23108-4a4a-db9a-b936-c478ff7ec0df</guid>
+      <description><![CDATA[Wie der US-Autobauer bestätigt, fallen bei diesem Schritt 2300 Jobs weg.]]></description>
+      <pubDate>Tue, 01 Dec 2026 11:00:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Leitentscheid – Bundesgericht senkt Hürde für Geldwäscherei-Verurteilungen</title>
+      <link>https://www.srf.ch/news/schweiz/leitentscheid-bundesgericht-senkt-huerde-fuer-geldwaescherei-verurteilungen</link>
+      <guid isPermaLink="false">urn:srf:article:01a230b5-7965-3d03-0390-dbdf6974035f</guid>
+      <description><![CDATA[Das Bundesgericht sagt: Wer kriminelle Gelder ins Ausland überweist, macht sich der Geldwäscherei strafbar.]]></description>
+      <pubDate>Tue, 01 Dec 2026 11:00:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Ausland] Frauen leiden unter Taliban – Gesundheitsversorgung für Afghaninnen wird immer prekärer</title>
+      <link>https://www.srf.ch/news/international/frauen-leiden-unter-taliban-gesundheitsversorgung-fuer-afghaninnen-wird-immer-prekaerer</link>
+      <guid isPermaLink="false">urn:srf:article:01a2301e-70b4-be64-35d8-d48c52641062</guid>
+      <description><![CDATA[Hilfsorganisationen ziehen sich zurück, Spitäler schliessen. Was das bedeutet, erklärt die SRF-Südasien-Korrespondentin.]]></description>
+      <pubDate>Tue, 01 Dec 2026 10:38:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Ausland] Staatsbesuch in Peking – Nordkoreas Machthaber Kim Jong Un ist in Peking empfangen worden</title>
+      <link>https://www.srf.ch/news/international/staatsbesuch-in-peking-nordkoreas-machthaber-kim-jong-un-ist-in-peking-empfangen-worden</link>
+      <guid isPermaLink="false">urn:srf:article:01a23087-2bfb-2c0c-64ed-62732ffb20d4</guid>
+      <description><![CDATA[Der Diktator ist zum ersten offiziellen Staatsbesuch eines Nordkoreaners seit 44 Jahren in China eingetroffen.]]></description>
+      <pubDate>Tue, 01 Dec 2026 10:11:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Marktbericht: Geldpolitik steht im Fokus der Anleger</title>
+      <link>https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html</link>
+      <guid isPermaLink="false">bd4b820c-f55a-4f6b-b67b-bdc08639fc21</guid>
+      <description><![CDATA[Die Anleger hoffen auf eine Jahresendrally, aktuell legt der DAX solide zu. Doch die Aussicht auf Zinserhöhungen der US-Notenbank Fed und der EZB im Dezember könnte die Kauflust dämpfen.]]></description>
+      <pubDate>Tue, 01 Dec 2026 10:08:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Wintersession des Parlaments – Holzkühe im Ständeratssaal ++ Mehr MwSt für Rüstungsfinanzierung</title>
+      <link>https://www.srf.ch/news/schweiz/wintersession-des-parlaments-holzkuehe-im-staenderatssaal-mehr-mwst-fuer-ruestungsfinanzierung</link>
+      <guid isPermaLink="false">urn:srf:article:01a22be8-8e01-c2cd-582e-95781432e810</guid>
+      <description><![CDATA[Hier im Sessionsticker finden Sie die wichtigsten Debatten und Entscheide der Wintersession der Eidgenössischen Räte.]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:57:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Ein gewaltsamer Übergriff unter Schülerinnen und Schülern beunruhigt Eltern</title>
+      <link>https://www.20min.ch/fr/story/la-tour-de-treme-fr-une-violente-agression-entre-eleves-inquiete-des-parents-103676860</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/la-tour-de-treme-fr-une-violente-agression-entre-eleves-inquiete-des-parents-103676860</guid>
+      <description><![CDATA[Ein Jugendlicher aus dem 9H musste nach Schlägen durch einen älteren Schüler eine Nacht im Spital verbringen. Die Schule hat die Jugendpolizei eingeschaltet.]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:40:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Moschee-Schliessung – Experte: «Die Behörden hatten die Moschee auf dem Schirm»</title>
+      <link>https://www.srf.ch/news/schweiz/moschee-schliessung-experte-die-behoerden-hatten-die-moschee-auf-dem-schirm</link>
+      <guid isPermaLink="false">urn:srf:article:01a23073-cd88-b9da-d396-17be8b0aa02e</guid>
+      <description><![CDATA[Kriminologe Ahmed Ajil erläutert, was der Fall Schaffhausen für andere Moscheen bedeutet – und für unsere Gesellschaft.]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:26:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Schokolade, Kekse und Nüsse vor Nikolaustag günstiger</title>
+      <link>https://www.tagesschau.de/wirtschaft/verbraucher/inflation-suessigkeiten-preise-schokolade-kekse-100.html</link>
+      <guid isPermaLink="false">edbff437-5fdf-4791-81e6-0bbef4da3126</guid>
+      <description><![CDATA[Schokolade, Obst, Nüsse: Pünktlich zu Beginn der Weihnachtszeit sind die Preise für Süßwaren gesunken. Käufer müssen allerdings genau hinschauen, denn es gibt deutliche Unterschiede.]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:21:26 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Tödlicher Unfall mit 167 km/h: Fahrer zu 5 Jahren Haft verurteilt</title>
+      <link>https://www.20min.ch/fr/story/nyon-vd-crash-mortel-a-167-kmh-le-conducteur-condamne-a-5-ans-de-prison-103674355</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/nyon-vd-crash-mortel-a-167-kmh-le-conducteur-condamne-a-5-ans-de-prison-103674355</guid>
+      <description><![CDATA[Der junge Raser, der 2024 den Tod seines Beifahrers verursacht hatte, wird fünf Jahre hinter Gittern verbringen. Das Gericht wertete die Tat nicht als vorsätzliche Tötung.]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:12:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Travel Tuesday: Was hinter dem Rabatt-Tag der Reisebranche steckt</title>
+      <link>https://www.tagesschau.de/wirtschaft/verbraucher/travel-tuesday-rabatte-urlaubsreisen-100.html</link>
+      <guid isPermaLink="false">3b102745-8e53-4a91-8f6b-cbf30bd8a3ce</guid>
+      <description><![CDATA[Nach Black Friday und Cyber Monday soll der Travel Tuesday Menschen zur frühzeitigen Urlaubsbuchung bewegen. Reiseveranstalter und Buchungsportale locken mit Sonderangeboten. Was steckt dahinter? Von Michelle Goddemeier.]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:10:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Eishockey – Hockeytalent Max Murschetz ist querschnittgelähmt</title>
+      <link>https://www.srf.ch/news/schweiz/eishockey-hockeytalent-max-murschetz-ist-querschnittgelaehmt</link>
+      <guid isPermaLink="false">urn:srf:article:01a2308d-8e8d-7068-4392-8ff13a30dd8b</guid>
+      <description><![CDATA[Nach einem Bandencrash im Oktober ist der 18-jährige Eishockeyspieler Max Murschetz inkomplett querschnittgelähmt.]]></description>
+      <pubDate>Tue, 01 Dec 2026 08:28:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Pierre Maudet wird 2028 für den Staatsrat kandidieren</title>
+      <link>https://www.20min.ch/fr/story/geneve-pierre-maudet-sera-candidat-au-conseil-d-etat-en-2028-103676835</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/geneve-pierre-maudet-sera-candidat-au-conseil-d-etat-en-2028-103676835</guid>
+      <description><![CDATA[Der für Gesundheit und Mobilität zuständige Regierungsrat will weitermachen. Er möchte seine Projekte einer Gesundheitskasse und einer U-Bahn erfolgreich zu Ende führen.]]></description>
+      <pubDate>Tue, 01 Dec 2026 08:26:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Über 4 Milliarden Franken – Die 13. AHV-Rente kommt: Was Pensionierte jetzt wissen müssen</title>
+      <link>https://www.srf.ch/news/schweiz/ueber-4-milliarden-franken-die-13-ahv-rente-kommt-was-pensionierte-jetzt-wissen-muessen</link>
+      <guid isPermaLink="false">urn:srf:article:01a1e8e0-22fc-95e4-0e7a-ed5fdfe6b440</guid>
+      <description><![CDATA[Wer Anspruch hat, wie die Auszahlung erfolgt und warum die Berechnung teilweise ziemlich komplex ist.]]></description>
+      <pubDate>Tue, 01 Dec 2026 07:43:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Mietwohnungen – Hypo-Referenzzinssatz bleibt historisch tief bei 1.25 Prozent</title>
+      <link>https://www.srf.ch/news/schweiz/mietwohnungen-hypo-referenzzinssatz-bleibt-historisch-tief-bei-1-25-prozent</link>
+      <guid isPermaLink="false">urn:srf:article:01a2304b-d376-ecdd-79f6-c327cd486d8a</guid>
+      <description><![CDATA[Mieterinnen und Mieter müssen also keine höheren Wohnkosten wegen des Referenzzinssatzes befürchten – im Moment.]]></description>
+      <pubDate>Tue, 01 Dec 2026 07:24:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Bewegt präsentierte Philippe Jeanneret seinen letzten Wetterbericht</title>
+      <link>https://www.20min.ch/fr/story/rts-philippe-jeanneret-a-presente-sa-derniere-meteo-103676802</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/rts-philippe-jeanneret-a-presente-sa-derniere-meteo-103676802</guid>
+      <description><![CDATA[Der legendäre Wettermoderator der RTS hat sich am Montagabend nach 37 Jahren Karriere und 11'000 Sendungen vom Publikum verabschiedet.]]></description>
+      <pubDate>Tue, 01 Dec 2026 07:11:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Warum sich KI nur schwer kontrollieren lässt</title>
+      <link>https://www.tagesschau.de/wirtschaft/digitales/ki-regulierung-grenzen-100.html</link>
+      <guid isPermaLink="false">738a0756-3b2a-4462-8419-cab5aa3e99e9</guid>
+      <description><![CDATA[Die Fortschritte bei Künstlicher Intelligenz sind rasant. Das wirft Fragen nach Kontrolle und Regulierung auf. Die Branche setzt dabei vor allem auf Selbstregulierung. Wie effektiv ist das? Von L.-M. Hiltscher.]]></description>
+      <pubDate>Tue, 01 Dec 2026 07:04:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Kein Stipendium, weil ihr Mitbewohner für sie aufkommen soll</title>
+      <link>https://www.20min.ch/fr/story/vaud-privee-de-bourse-car-son-colocataire-devrait-l-entretenir-103675114</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/vaud-privee-de-bourse-car-son-colocataire-devrait-l-entretenir-103675114</guid>
+      <description><![CDATA[Einer Studentin aus der Waadt wurde die finanzielle Unterstützung aufgrund der finanziellen Situation ihres Mitbewohners verweigert. Das kantonale Amt ging davon aus, dass sie in einer Lebensgemeinschaft leben.]]></description>
+      <pubDate>Tue, 01 Dec 2026 06:57:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Bundesasylzentrum Flumenthal – Pilotprojekt für renitente Asylsuchende wird vorläufig gestoppt</title>
+      <link>https://www.srf.ch/news/schweiz/bundesasylzentrum-flumenthal-pilotprojekt-fuer-renitente-asylsuchende-wird-vorlaeufig-gestoppt</link>
+      <guid isPermaLink="false">urn:srf:article:01a22bd6-89cc-4150-49b3-85a1810366d1</guid>
+      <description><![CDATA[Renitente Asylsuchende im Asylzentrum bei Deitingen sollten testweise separiert werden. Nun wird das Projekt sistiert.]]></description>
+      <pubDate>Tue, 01 Dec 2026 06:03:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] 11KM-Podcast: Bereichert sich Trump im Amt?</title>
+      <link>https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-trump-bereicherung-100.html</link>
+      <guid isPermaLink="false">2331a141-e54b-4610-baea-8965f26076be</guid>
+      <description><![CDATA[Donald Trump hält Nvidia-Aktien und greift als US-Präsident in die Geschäfte des Konzerns ein. Der Podcast 11KM fragt, ob Trump hier Grenzen überschreitet.]]></description>
+      <pubDate>Tue, 01 Dec 2026 05:30:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Ausland] Mögliche Gefahr – Nach Gefährdungslage in Trier: Polizei nimmt 22-Jährigen fest</title>
+      <link>https://www.srf.ch/news/international/moegliche-gefahr-nach-gefaehrdungslage-in-trier-polizei-nimmt-22-jaehrigen-fest</link>
+      <guid isPermaLink="false">urn:srf:article:01a22fe9-29d4-898f-30b1-ea08e0e23431</guid>
+      <description><![CDATA[Die Polizei schloss gestern den Weihnachtsmarkt und Teile der Innenstadt. Mittlerweile hat sie Entwarnung gegeben.]]></description>
+      <pubDate>Tue, 01 Dec 2026 05:30:15 GMT</pubDate>
+    </item>
     <item>
       <title>[SRF Ausland] Schutzraum in Berlin – Letzte Schlacht um Nazi-Bunker</title>
       <link>https://www.srf.ch/news/international/schutzraum-in-berlin-letzte-schlacht-um-nazi-bunker</link>
@@ -22,8 +190,8 @@
       <pubDate>Tue, 01 Dec 2026 04:59:21 GMT</pubDate>
     </item>
     <item>
-      <title>[SRF Schweiz] Wintersession 2026 – Was, wenn der Nationalrat Nein zum Budget sagt?</title>
-      <link>https://www.srf.ch/news/schweiz/wintersession-2026-was-wenn-der-nationalrat-nein-zum-budget-sagt</link>
+      <title>[SRF Schweiz] Wintersession 2026 – Nationalrat will Budget ablehnen – kommt es jetzt zum Shutdown?</title>
+      <link>https://www.srf.ch/news/schweiz/wintersession-2026-nationalrat-will-budget-ablehnen-kommt-es-jetzt-zum-shutdown</link>
       <guid isPermaLink="false">urn:srf:article:01a22c6c-dc87-5c56-470c-39a96d033fd5</guid>
       <description><![CDATA[Die Finanzkommission des Nationalrats empfiehlt Bundesbudget zur Ablehnung. Was, wenn der Nationalrat dem Folge leistet?]]></description>
       <pubDate>Tue, 01 Dec 2026 04:46:49 GMT</pubDate>
@@ -48,6 +216,13 @@
       <guid isPermaLink="false">urn:srf:article:01a22b87-48a3-5c37-3723-acd96a81d2c6</guid>
       <description><![CDATA[Der Walliser Nationalrat Michael Graber steht auf dem Bundesratsticket der SVP. Was sein Umfeld über ihn sagt.]]></description>
       <pubDate>Tue, 01 Dec 2026 04:29:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen</title>
+      <link>https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-100.html</link>
+      <guid isPermaLink="false">037ee49c-6285-4424-bbc7-d799155d9126</guid>
+      <description><![CDATA[Nach turbulenten Wochen muss Nvidia-Chef Huang in dieser Woche gleich zweimal vor dem US-Kongress aussagen. Es geht um KI-Technik, die illegal nach China gekommen sein könnte - und was der US-Konzern davon wusste. Von Anne Schneider.]]></description>
+      <pubDate>Tue, 01 Dec 2026 04:11:28 GMT</pubDate>
     </item>
     <item>
       <title>[Tagesschau Europa] Nach Anschlägen: Estland schließt die Grenze zu Russland</title>
@@ -120,13 +295,6 @@
       <pubDate>Mon, 30 Nov 2026 18:48:08 GMT</pubDate>
     </item>
     <item>
-      <title>[SRF Schweiz] Wintersession des Parlaments – Erster Sessionstag zu Ende +++ AHV und IV werden digitalisiert</title>
-      <link>https://www.srf.ch/news/schweiz/wintersession-des-parlaments-erster-sessionstag-zu-ende-ahv-und-iv-werden-digitalisiert</link>
-      <guid isPermaLink="false">urn:srf:article:01a22be8-8e01-c2cd-582e-95781432e810</guid>
-      <description><![CDATA[Hier im Sessionsticker finden Sie die wichtigsten Debatten und Entscheide der Wintersession der Eidgenössischen Räte.]]></description>
-      <pubDate>Mon, 30 Nov 2026 18:43:32 GMT</pubDate>
-    </item>
-    <item>
       <title>[SRF Schweiz] Feuerwerksinitiative – Feuerwerksbranche konsterniert und kämpferisch nach Knaller-Nein</title>
       <link>https://www.srf.ch/news/schweiz/feuerwerksinitiative-feuerwerksbranche-konsterniert-und-kaempferisch-nach-knaller-nein</link>
       <guid isPermaLink="false">urn:srf:article:01a22c9a-4f6e-64a5-8f07-8c2760a155df</guid>
@@ -197,13 +365,6 @@
       <pubDate>Mon, 30 Nov 2026 17:19:40 GMT</pubDate>
     </item>
     <item>
-      <title>[Tagesschau Wirtschaft] Marktbericht: DAX kann Plus nicht halten</title>
-      <link>https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html</link>
-      <guid isPermaLink="false">f3ea6ffc-6883-4047-8845-3dc8c94479cb</guid>
-      <description><![CDATA[Mit einem ruhigen Handelstag verabschiedet sich der DAX von einem spektakulären Börsenmonat. Trotz einer weiter sinkenden Inflation driftete der Leitindex leicht ins Minus.]]></description>
-      <pubDate>Mon, 30 Nov 2026 17:08:36 GMT</pubDate>
-    </item>
-    <item>
       <title>[SRF Schweiz] Verhalten bei Unfällen – So reagieren Sie richtig bei einer Massenkarambolage</title>
       <link>https://www.srf.ch/news/schweiz/verhalten-bei-unfaellen-so-reagieren-sie-richtig-bei-einer-massenkarambolage</link>
       <guid isPermaLink="false">urn:srf:article:01a22bc8-084f-fa9f-032d-1446a21e8ca7</guid>
@@ -254,7 +415,7 @@
     </item>
     <item>
       <title>[SRF Schweiz] Debatte übers Rentenalter – Wie viel länger müssten wir arbeiten, um die 13. AHV zu bezahlen?</title>
-      <link>https://www.srf.ch/news/schweiz/debatte-uebers-rentenalter-wie-viel-laenger-muessten-wir-arbeiten-um-die-13-ahv-zu-bezahlen</link>
+      <link>https://www.srf.ch/news/debatte-uebers-rentenalter-wie-viel-laenger-muessten-wir-arbeiten-um-die-13-ahv-zu-bezahlen</link>
       <guid isPermaLink="false">urn:srf:article:01a22b88-e686-18da-f69d-f5630e9a89e3</guid>
       <description><![CDATA[Ein paar Monate länger arbeiten reicht nicht: Um die 13. AHV übers Rentenalter zu zahlen, brauchts fast Rentenalter 67.]]></description>
       <pubDate>Mon, 30 Nov 2026 15:09:39 GMT</pubDate>
@@ -288,8 +449,8 @@
       <pubDate>Mon, 30 Nov 2026 14:27:43 GMT</pubDate>
     </item>
     <item>
-      <title>[SRF Schweiz] Bundesratswahl vom 9. Dezember – Nach Hearing: Für Bauern sind Aeschi und Graber wählbar</title>
-      <link>https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-nach-hearing-fuer-bauern-sind-aeschi-und-graber-waehlbar</link>
+      <title>[SRF Schweiz] Bundesratswahl vom 9. Dezember – Aeschi zu Rangelei: «Ich möchte mich in aller Form entschuldigen»</title>
+      <link>https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-aeschi-zu-rangelei-ich-moechte-mich-in-aller-form-entschuldigen</link>
       <guid isPermaLink="false">urn:srf:article:01a2278c-b471-f478-8006-727057af4bf4</guid>
       <description><![CDATA[Diese Woche finden die ersten Hearings statt. Im Ticker zur Bundesratswahl finden Sie alle wichtigen News dazu.]]></description>
       <pubDate>Mon, 30 Nov 2026 13:53:39 GMT</pubDate>
@@ -314,6 +475,13 @@
       <guid isPermaLink="false">urn:srf:article:01a22b94-7f5f-73a2-2bae-6b8f1a3db8c5</guid>
       <description><![CDATA[Die Wildbrücke überspannt den zehnspurigen 101‑Highway. Sie soll auch der genetischen Vielfalt der Pumas dienen.]]></description>
       <pubDate>Mon, 30 Nov 2026 13:06:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Nebenkostenabrechnung, Bahnfahren, Weihnachten – Das ändert sich im Dezember!</title>
+      <link>https://www.mdr.de/ratgeber/neu-ab/vermieter-geschenke-heizung,aenderungen-dezember-100.html</link>
+      <guid isPermaLink="false">977221ad-b841-4ebd-8852-a880fe470fac</guid>
+      <description><![CDATA[Für viele gilt: Die Nebenkostenabrechnung für 2025 muss bis zum 31. Dezember zugestellt sein. Damit Weihnachtspost pünktlich ankommt, sollten Fristen beachtet werden. Bei der DB gilt ab 13. Dezember ein neuer Fahrplan.]]></description>
+      <pubDate>Mon, 30 Nov 2026 13:04:51 GMT</pubDate>
     </item>
     <item>
       <title>[Tagesschau Wirtschaft] Beschwerden auf Instagram und Facebook sollen einfacher werden</title>
@@ -349,132 +517,6 @@
       <guid isPermaLink="false">38c2d638-3f95-42ce-bd68-1cb73d5a4c7e</guid>
       <description><![CDATA[Bei den Protesten in Frankreich wurde massiv Tränengas eingesetzt - offenbar mit schweren Folgen insbesondere für Frauen. Zahlreiche Französinnen berichten von Unterleibskrämpfen, Blutungen und sogar Fehlgeburten. Von C. Dylla.]]></description>
       <pubDate>Mon, 30 Nov 2026 12:11:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Journal de Morges] Pablo Lachat und Alain Witz sind die Helden des Waadtländer Sports</title>
-      <link>https://journaldemorges.ch/actualite/pablo-lachat-et-alain-witz-heros-du-sport-vaudois/</link>
-      <guid isPermaLink="false">https://journaldemorges.ch/actualite/pablo-lachat-et-alain-witz-heros-du-sport-vaudois/</guid>
-      <description><![CDATA[Zwei Sportler aus der Region wurden vom Kanton bei der Waadtländer Sportverdienstfeier geehrt: der Medaillengewinner aus Bussigny sowie der unermüdliche Chef der Tour du Pays de Vaud.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:51:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Bundesratswahlen – Wilde Bundesratswahl: Schnegg hält sich alle Optionen offen</title>
-      <link>https://www.srf.ch/news/dialog/bundesratswahlen-wilde-bundesratswahl-schnegg-haelt-sich-alle-optionen-offen</link>
-      <guid isPermaLink="false">urn:srf:article:01a22bf3-0f59-2c55-7fe0-332ff203ff2e</guid>
-      <description><![CDATA[Trotz einer schriftlichen Zusage will der Berner Regierungsrat nicht sagen, ob er eine wilde Wahl annehmen würde.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:23:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>[20 Min Romandie] Genf positioniert sich als weltweiter Spitzenreiter im Kampf gegen Aids</title>
-      <link>https://www.20min.ch/fr/story/geneve-geneve-se-positionne-en-leader-mondial-de-la-lutte-contre-le-sida-103676483</link>
-      <guid isPermaLink="false">https://www.20min.ch/fr/story/geneve-geneve-se-positionne-en-leader-mondial-de-la-lutte-contre-le-sida-103676483</guid>
-      <description><![CDATA[Der Kanton wird die wichtigsten internationalen wissenschaftlichen Konferenzen zur Vorbeugung einer HIV-Infektion ausrichten. Dafür wurden drei Millionen freigegeben.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:15:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] SVP-Nationalrat vor Gericht – Michaël Buffat zu drei Jahren Freiheitsstrafe verurteilt</title>
-      <link>https://www.srf.ch/news/schweiz/svp-nationalrat-vor-gericht-michael-buffat-zu-drei-jahren-freiheitsstrafe-verurteilt</link>
-      <guid isPermaLink="false">urn:srf:article:01a22b4d-ee2c-7645-5c3e-7ea0564ba5e8</guid>
-      <description><![CDATA[Ein Gericht hat den SVP-Nationalrat (VD) wegen Gewalt gegen seine Ex-Partnerin schuldig gesprochen.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:14:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Ausland] Rechtsruck in Spanien – Sozialist Pedro Sánchez tritt zurück</title>
-      <link>https://www.srf.ch/news/international/rechtsruck-in-spanien-sozialist-pedro-sanchez-tritt-zurueck</link>
-      <guid isPermaLink="false">urn:srf:article:01a2277a-9a36-ce34-abb7-6150690e97ce</guid>
-      <description><![CDATA[Ein Rechtsbündnis hat die vorgezogene Parlamentswahl in der viertgrössten EU-Volkswirtschaft klar gewonnen.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:09:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Europa] Internationaler Strafgerichtshof: Recht sprechen unter Sanktionsdruck</title>
-      <link>https://www.tagesschau.de/ausland/europa/internationaler-strafgerichtshof-umgang-sanktionen-100.html</link>
-      <guid isPermaLink="false">c4da7513-dc1c-4f96-a6be-cbe99657b720</guid>
-      <description><![CDATA[Die USA lassen keinen Zweifel daran - sie wollen den Internationalen Strafgerichtshof "zerlegen". Eines ihrer Mittel sind Sanktionen gegen das Gericht und gegen die Richter. Was bedeutet das für sie - und kann die EU sie schützen? Von J.-M. Magro.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:05:38 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Journal de Morges] Morges Saint-Prex siegt mit der Schlusssirene</title>
-      <link>https://journaldemorges.ch/sports/omnisports/morges-saint-prex-simpose-au-buzzer/</link>
-      <guid isPermaLink="false">https://journaldemorges.ch/sports/omnisports/morges-saint-prex-simpose-au-buzzer/</guid>
-      <description><![CDATA[Vor einem sehr komplizierten Monat Dezember musste Morges Saint-Prex am Samstag gegen Winterthur gewinnen. Die Red Devils machten es sich selbst schwer, bevor sie durch einen erlösenden Korb von Eric Moullet erlöst wurden.]]></description>
-      <pubDate>Mon, 30 Nov 2026 10:56:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>[20 Min Romandie] Die TPG haben die von den Cyberpiraten genutzte Schwachstelle identifiziert</title>
-      <link>https://www.20min.ch/fr/story/geneve-les-tpg-ont-identifie-la-faille-utilisee-par-les-cyberpirates-103676463</link>
-      <guid isPermaLink="false">https://www.20min.ch/fr/story/geneve-les-tpg-ont-identifie-la-faille-utilisee-par-les-cyberpirates-103676463</guid>
-      <description><![CDATA[Die Kriminellen verübten einen Phishing-Versuch, indem sie gestohlene persönliche Daten der Kunden nutzten. Die Operation wurde sehr schnell umgesetzt.]]></description>
-      <pubDate>Mon, 30 Nov 2026 10:41:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>[RTS Vaud] Vorsicht bei Leitungswasser nach dem Löschen eines Brandes in Bex</title>
-      <link>https://www.rts.ch/info/regions/vaud/2026/article/bex-alerte-sur-l-eau-du-robinet-apres-un-incendie-29432920.html?rts_source=rss_t</link>
-      <guid isPermaLink="false">29432920</guid>
-      <description><![CDATA[In Bex (VD) könnte die Wasserqualität in einem Teil des Netzes nach dem Löschen eines Brandes beeinträchtigt sein, wie aus einer am Sonntag von der Gemeinde veröffentlichten Mitteilung hervorgeht. Wenn das W]]></description>
-      <pubDate>Mon, 30 Nov 2026 10:40:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Gesellschaft] Kopftuch bei Kindern – «Mami, ich will ein Kopftuch tragen»</title>
-      <link>https://www.srf.ch/kultur/gesellschaft-religion/kopftuch-bei-kindern-mami-ich-will-ein-kopftuch-tragen</link>
-      <guid isPermaLink="false">urn:srf:article:01a21d3c-fa84-058c-7237-61965952e5ba</guid>
-      <description><![CDATA[Liana wollte mit acht ein Kopftuch tragen. Wie frei können Kinder über so etwas entscheiden?]]></description>
-      <pubDate>Mon, 30 Nov 2026 10:30:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Europa] Alberto Núñez Feijóo: Der Anti-Sánchez</title>
-      <link>https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html</link>
-      <guid isPermaLink="false">4019ac1d-06a3-4433-aa5e-84ba86495388</guid>
-      <description><![CDATA[Bereits zum zweiten Mal ist Alberto Núñez Feijóo mit der PP Spaniens stärkste Kraft geworden - und dieses Mal reichen die Stimmen für eine Regierungsbildung. Der Galicier will vieles anders machen als Amtsinhaber Sánchez. Von J. Macher.]]></description>
-      <pubDate>Mon, 30 Nov 2026 09:16:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>[20 Min Romandie] Er entdeckt einen Gecko, der sich im Motor seines Autos versteckt hat</title>
-      <link>https://www.20min.ch/fr/story/neuchatel-il-decouvre-un-gecko-refugie-dans-le-moteur-de-sa-voiture-103676384</link>
-      <guid isPermaLink="false">https://www.20min.ch/fr/story/neuchatel-il-decouvre-un-gecko-refugie-dans-le-moteur-de-sa-voiture-103676384</guid>
-      <description><![CDATA[Ein Neuenburger fand eine mediterrane Eidechse unter der Motorhaube seines Autos. Das Tier wurde einer Auffangstation übergeben, die vor den Risiken beim Kauf «ungewöhnlicher» Tierarten warnt.]]></description>
-      <pubDate>Mon, 30 Nov 2026 08:52:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Wirtschaft] Spezialchemiekonzern – Clariant übernimmt Ashland und richtet Portfolio neu aus</title>
-      <link>https://www.srf.ch/news/wirtschaft/spezialchemiekonzern-clariant-uebernimmt-ashland-und-richtet-portfolio-neu-aus</link>
-      <guid isPermaLink="false">urn:srf:article:01a22b62-dee5-a22e-8324-829826aa83cb</guid>
-      <description><![CDATA[Der Schweizer Konzern erwartet durch den Zusammenschluss jährliche Synergien von rund 170 Millionen Dollar.]]></description>
-      <pubDate>Mon, 30 Nov 2026 08:44:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Ausland] Proteste in Frankreich – Frauen klagen über massive Gesundheitsprobleme wegen Tränengas</title>
-      <link>https://www.srf.ch/news/international/proteste-in-frankreich-frauen-klagen-ueber-massive-gesundheitsprobleme-wegen-traenengas</link>
-      <guid isPermaLink="false">urn:srf:article:01a22b32-6bd8-8336-ee86-18f07842dd9a</guid>
-      <description><![CDATA[Tausende Frauen in Frankreich berichten über gynäkologische Probleme wegen Tränengas. Was steckt dahinter?]]></description>
-      <pubDate>Mon, 30 Nov 2026 07:57:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Hartgekochte Eier – Schluss mit Schälfrust: Das Alter des Eis ist entscheidend</title>
-      <link>https://www.srf.ch/sendungen/kassensturz-espresso/espresso/hartgekochte-eier-schluss-mit-schaelfrust-das-alter-des-eis-ist-entscheidend</link>
-      <guid isPermaLink="false">urn:srf:article:01a21c83-5d40-0092-8a08-0977d8897da9</guid>
-      <description><![CDATA[Warum lässt sich die Schale des hartgekochten Eis oft schlecht entfernen? Es liegt am Alter des Eis.]]></description>
-      <pubDate>Mon, 30 Nov 2026 07:34:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Journal de Morges] Préverenges: Soleil d’Automne feiert seinen 50. Frühling</title>
-      <link>https://journaldemorges.ch/actualite/societe/preverenges-soleil-dautomne-fete-son-50e-printemps/</link>
-      <guid isPermaLink="false">https://journaldemorges.ch/actualite/societe/preverenges-soleil-dautomne-fete-son-50e-printemps/</guid>
-      <description><![CDATA[Soleil d’Automne feiert sein halbes Jahrhundert. Durch die Förderung sozialer Bindungen zwischen Senioren kann der Verein auf die Unterstützung der Stadtverwaltung zählen.]]></description>
-      <pubDate>Mon, 30 Nov 2026 06:43:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Nein zu höherer Mehrwertsteuer – Die schwierige Suche nach einem AHV-Kompromiss</title>
-      <link>https://www.srf.ch/news/nein-zu-hoeherer-mehrwertsteuer-die-schwierige-suche-nach-einem-ahv-kompromiss</link>
-      <guid isPermaLink="false">urn:srf:article:01a22a0a-bed7-e4e4-7769-15438adfeec1</guid>
-      <description><![CDATA[Nach dem Nein zur Mehrwertsteuererhöhung: Wie weiter bei der AHV? Der SRF-Bundeshausredaktor ordnet ein.]]></description>
-      <pubDate>Mon, 30 Nov 2026 06:19:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Kriegsmaterialexport – Erstmals führt eine Abstimmung zu Lockerungen – ein Rückblick</title>
-      <link>https://www.srf.ch/news/kriegsmaterialexport-erstmals-fuehrt-eine-abstimmung-zu-lockerungen-ein-rueckblick</link>
-      <guid isPermaLink="false">urn:srf:article:01a22761-7cbe-2690-7580-f4bdc30cad2e</guid>
-      <description><![CDATA[Das Volk sagt Ja zur Lockerung beim Kriegsmaterial – ein Novum. Initiativen führten historisch zu mehr Einschränkungen.]]></description>
-      <pubDate>Mon, 30 Nov 2026 05:47:12 GMT</pubDate>
     </item>
   </channel>
 </rss>
