@@ -5,14 +5,455 @@
     <link>https://script.google.com/macros/s/AKfycbz6SvTID90HKEdEWHahliKtZZxXUkzuV6VOIh6OltxPFDQJ-GQH/exec</link>
     <description>KI-gefilterter Newsfeed aus dem Google Sheet Schweiz</description>
     <language>de</language>
-    <lastBuildDate>Mon, 21 Dec 2026 11:58:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:30:35 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
-      <title>[20 Min Romandie] IT-Panne an den HUG, die Chirurgie ist beeinträchtigt</title>
-      <link>https://www.20min.ch/fr/story/geneve-panne-informatique-aux-hug-la-chirurgie-est-entravee-103689384</link>
-      <guid isPermaLink="false">https://www.20min.ch/fr/story/geneve-panne-informatique-aux-hug-la-chirurgie-est-entravee-103689384</guid>
-      <description><![CDATA[Eine schwere Panne trifft die Universitätsspitäler Genf seit diesem Montagmorgen. Nur Eingriffe im Zusammenhang mit lebensbedrohlichen Prognosen werden durchgeführt.]]></description>
-      <pubDate>Mon, 21 Dec 2026 11:59:43 GMT</pubDate>
+      <title>[SRF Ausland] UNO-Generalsekretär – Catherine Pollard: Statt Nachfolge bloss Übergangsverwalterin</title>
+      <link>https://www.srf.ch/news/international/uno-generalsekretaer-catherine-pollard-statt-nachfolge-bloss-uebergangsverwalterin</link>
+      <guid isPermaLink="false">urn:srf:article:01a29add-a5b7-28a3-3d57-5511bbf17909</guid>
+      <description><![CDATA[Der UNO-Sicherheitsrat kann sich nicht rechtzeitig auf eine Nachfolge von UNO-Generalsekretär António Guterres einigen.]]></description>
+      <pubDate>Tue, 22 Dec 2026 05:08:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Gruyère unter Druck – Weniger Gruyère AOP: Branche muss Produktion drosseln</title>
+      <link>https://www.srf.ch/news/schweiz/gruyere-unter-druck-weniger-gruyere-aop-branche-muss-produktion-drosseln</link>
+      <guid isPermaLink="false">urn:srf:article:01a27e77-3532-f79e-2c02-e6524b580f93</guid>
+      <description><![CDATA[Nächstes Jahr sollen zehn Prozent weniger Gruyère AOP produziert werden. Der Grund liegt in den USA, aber nicht nur.]]></description>
+      <pubDate>Tue, 22 Dec 2026 04:52:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Debatte um Kernenergie – AKW-Neubau: Studie warnt vor Kostenexplosionen</title>
+      <link>https://www.srf.ch/news/schweiz/debatte-um-kernenergie-akw-neubau-studie-warnt-vor-kostenexplosionen</link>
+      <guid isPermaLink="false">urn:srf:article:01a29972-3d67-feba-964d-d70910369d82</guid>
+      <description><![CDATA[Ein neues AKW dürfte zwischen 8 und 43 Milliarden Franken kosten. Eine Studie zeigt: Meist wird es noch viel teurer.]]></description>
+      <pubDate>Tue, 22 Dec 2026 04:52:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Ausland] SpaceX testet Riesen-Rakete – Greifarm fängt abgetrennten Booster erfolgreich auf</title>
+      <link>https://www.srf.ch/news/international/spacex-testet-riesen-rakete-greifarm-faengt-abgetrennten-booster-erfolgreich-auf</link>
+      <guid isPermaLink="false">urn:srf:article:01a29b22-1cdf-bec1-ffca-6caa9a391cf7</guid>
+      <description><![CDATA[Die Rakete Starship trennte sich nach dem Start erfolgreich von ihrem Booster und soll nun 14 Mal um die Erde kreisen.]]></description>
+      <pubDate>Tue, 22 Dec 2026 04:50:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Actualitiés] Schliessung der Gemeindeverwaltung</title>
+      <link>https://www.morges.ch/actualites/fermeture-de-l-administration-communale-214616</link>
+      <guid isPermaLink="false">https://www.morges.ch/actualites/fermeture-de-l-administration-communale-214616</guid>
+      <description><![CDATA[Aktuelles - 21.12.2026]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Verteilung der Direktionen für die nächste Legislaturperiode</title>
+      <link>https://www.morges.ch/espace-presse/repartition-des-directions-pour-la-prochaine-legislature-213232</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/repartition-des-directions-pour-la-prochaine-legislature-213232</guid>
+      <description><![CDATA[12.06.2026]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] La Fête de la Danse feiert ihre 5. Ausgabe in Morges</title>
+      <link>https://www.morges.ch/espace-presse/la-fete-de-la-danse-celebre-sa-5eme-edition-morgienne-212925</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/la-fete-de-la-danse-celebre-sa-5eme-edition-morgienne-212925</guid>
+      <description><![CDATA[01.05.2026]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Der Hydriscore, um die Trinkwasserreserven in der Region Morges zu kennen</title>
+      <link>https://www.morges.ch/espace-presse/lhydriscore-pour-connaitre-les-reserves-deau-potable-en-region-morgienne-212916</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/lhydriscore-pour-connaitre-les-reserves-deau-potable-en-region-morgienne-212916</guid>
+      <description><![CDATA[28.04.2026]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Jahresrechnung 2025: Ergebnis nahe am Ausgleich, über den Prognosen</title>
+      <link>https://www.morges.ch/espace-presse/comptes-2025-resultat-proche-de-lequilibre-superieur-aux-previsions-212892</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/comptes-2025-resultat-proche-de-lequilibre-superieur-aux-previsions-212892</guid>
+      <description><![CDATA[22.04.2026]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Diego Buccino, Preisträger des Wettbewerbs für eine Künstlerresidenz in Genua</title>
+      <link>https://www.morges.ch/espace-presse/diego-buccino-laureat-du-concours-pour-une-residence-artistique-a-genes-212713</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/diego-buccino-laureat-du-concours-pour-une-residence-artistique-a-genes-212713</guid>
+      <description><![CDATA[01.04.2026]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Neue Skulptur im Bahnhofsviertel</title>
+      <link>https://www.morges.ch/espace-presse/nouvelle-sculpture-dans-le-quartier-de-la-gare-212669</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/nouvelle-sculpture-dans-le-quartier-de-la-gare-212669</guid>
+      <description><![CDATA[25.03.2026]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Das Projekt „Morges, zero waste“ hat sein Ziel erreicht</title>
+      <link>https://www.morges.ch/espace-presse/le-projet-morges-ville-zero-dechet-a-atteint-son-objectif-212508</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/le-projet-morges-ville-zero-dechet-a-atteint-son-objectif-212508</guid>
+      <description><![CDATA[24.02.2026]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Die Stadt Morges erhält das Label „Gesunde Gemeinde“</title>
+      <link>https://www.morges.ch/espace-presse/la-ville-de-morges-obtient-le-label-commune-en-sante--212311</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/la-ville-de-morges-obtient-le-label-commune-en-sante--212311</guid>
+      <description><![CDATA[05.02.2026]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Die Gemeinde zieht Bilanz über die Legislaturperiode 2021-2026</title>
+      <link>https://www.morges.ch/espace-presse/la-municipalite-tire-le-bilan-de-la-legislature-2021-2026-212116</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/la-municipalite-tire-le-bilan-de-la-legislature-2021-2026-212116</guid>
+      <description><![CDATA[26.01.2026]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Das Kindernetzwerk Morges wird am kommenden 1. Januar gegründet</title>
+      <link>https://www.morges.ch/espace-presse/le-reseau-enfance-morges-va-naitre-le-1er-janvier-prochain-211917</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/le-reseau-enfance-morges-va-naitre-le-1er-janvier-prochain-211917</guid>
+      <description><![CDATA[09.12.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Morges stärkt die Attraktivität seiner Geschäfte</title>
+      <link>https://www.morges.ch/espace-presse/morges-renforce-lattractivite-de-ses-commerces-211776</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/morges-renforce-lattractivite-de-ses-commerces-211776</guid>
+      <description><![CDATA[18.11.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Das Haus des Tourismus zieht in das Rathaus</title>
+      <link>https://www.morges.ch/espace-presse/la-maison-du-tourisme-rejoint-lhotel-de-ville-211696</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/la-maison-du-tourisme-rejoint-lhotel-de-ville-211696</guid>
+      <description><![CDATA[28.10.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Kulturpreise 2025: Salvatore Gervasi, Nella Stücker und Fanny Holland ausgezeichnet</title>
+      <link>https://www.morges.ch/espace-presse/recompenses-culturelles-2025-salvatore-gervasi-nella-stucker-et-fanny-holland-distingues-211675</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/recompenses-culturelles-2025-salvatore-gervasi-nella-stucker-et-fanny-holland-distingues-211675</guid>
+      <description><![CDATA[22.10.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Brustkrebs: Die Kraft der Kunst</title>
+      <link>https://www.morges.ch/espace-presse/cancer-du-sein-le-pouvoir-de-lart-211616</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/cancer-du-sein-le-pouvoir-de-lart-211616</guid>
+      <description><![CDATA[20.10.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Ein vorsichtiges Budget 2026 in einem unruhigen Umfeld</title>
+      <link>https://www.morges.ch/espace-presse/un-budget-2026-prudent-dans-un-contexte-perturbe-211452</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/un-budget-2026-prudent-dans-un-contexte-perturbe-211452</guid>
+      <description><![CDATA[01.10.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Ein Klimaplan für das nächste Vierteljahrhundert</title>
+      <link>https://www.morges.ch/espace-presse/un-plan-climat-pour-le-prochain-quart-de-siecle-211385</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/un-plan-climat-pour-le-prochain-quart-de-siecle-211385</guid>
+      <description><![CDATA[24.09.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Les Jardins de Louis, ausgewähltes Projekt zum Betrieb der saisonalen Erfrischungsbar</title>
+      <link>https://www.morges.ch/espace-presse/les-jardins-de-louis-projet-retenu-pour-exploiter-la-buvette-saisonniere-211450</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/les-jardins-de-louis-projet-retenu-pour-exploiter-la-buvette-saisonniere-211450</guid>
+      <description><![CDATA[16.09.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Morges eröffnet seine urbane Baumschule</title>
+      <link>https://www.morges.ch/espace-presse/morges-ouvre-sa-pepiniere-urbaine-211231</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/morges-ouvre-sa-pepiniere-urbaine-211231</guid>
+      <description><![CDATA[09.09.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Die europäischen Tage des Denkmals in Morges</title>
+      <link>https://www.morges.ch/espace-presse/les-journees-europeennes-du-patrimoine-a-morges-211273</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/les-journees-europeennes-du-patrimoine-a-morges-211273</guid>
+      <description><![CDATA[08.09.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Das Renovierungs- und Umbauprojekt der Eishalle kann vorankommen</title>
+      <link>https://www.morges.ch/espace-presse/le-projet-de-renovation-transformation-de-la-patinoire-peut-aller-de-lavant-209499</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/le-projet-de-renovation-transformation-de-la-patinoire-peut-aller-de-lavant-209499</guid>
+      <description><![CDATA[06.05.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Morges verabschiedet eine neue Politik für körperliche Aktivität und Sport</title>
+      <link>https://www.morges.ch/espace-presse/morges-adopte-une-nouvelle-politique-de-lactivite-physique-et-du-sport-209415</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/morges-adopte-une-nouvelle-politique-de-lactivite-physique-et-du-sport-209415</guid>
+      <description><![CDATA[29.04.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Gemeinderechnung 2024: Ein begrenzter Aufwandüberschuss</title>
+      <link>https://www.morges.ch/espace-presse/comptes-communaux-2024--un-excedent-de-charges-limite-209371</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/comptes-communaux-2024--un-excedent-de-charges-limite-209371</guid>
+      <description><![CDATA[15.04.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Umgestaltungs- und Renovierungsprojekt der Eishalle Eaux-Minérales: Einreichung eines Antrags auf ein Volksreferendum</title>
+      <link>https://www.morges.ch/espace-presse/projet-de-transformation-renovation-de-la-patinoire-des-eaux-minerales--depot-dune-demande-de-referendum-populaire-209292</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/projet-de-transformation-renovation-de-la-patinoire-des-eaux-minerales--depot-dune-demande-de-referendum-populaire-209292</guid>
+      <description><![CDATA[31.03.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Die Region Morges will auf die Bedürfnisse des lokalen Fussballs eingehen</title>
+      <link>https://www.morges.ch/espace-presse/la-region-morgienne-veut-repondre-aux-besoins-du-football-local-209198</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/la-region-morgienne-veut-repondre-aux-besoins-du-football-local-209198</guid>
+      <description><![CDATA[20.03.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges Presse] Morges bringt seine Schaffenden am 8. März 2025 zusammen</title>
+      <link>https://www.morges.ch/espace-presse/morges-reunit-ses-creatrices-le-8-mars-2025-209074</link>
+      <guid isPermaLink="false">https://www.morges.ch/espace-presse/morges-reunit-ses-creatrices-le-8-mars-2025-209074</guid>
+      <description><![CDATA[25.02.2025]]></description>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Der Kanton schliesst eine Berghütte mit sofortiger Wirkung</title>
+      <link>https://www.20min.ch/fr/story/valais-le-canton-ferme-avec-effet-immediat-un-refuge-de-montagne-103689800</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/valais-le-canton-ferme-avec-effet-immediat-un-refuge-de-montagne-103689800</guid>
+      <description><![CDATA[Die Behörden des Wallis haben die Schließung der Cabane de l’A Neuve angeordnet. Ursache sind nicht genehmigte Arbeiten und Sicherheitsmängel.]]></description>
+      <pubDate>Mon, 21 Dec 2026 20:51:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Europa] Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle</title>
+      <link>https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html</link>
+      <guid isPermaLink="false">d37c02cd-a92f-4b06-b2fc-fe32141cc2c3</guid>
+      <description><![CDATA[Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung, verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von O. Soos.]]></description>
+      <pubDate>Mon, 21 Dec 2026 20:51:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>[RTS Vaud] Der Cyberangriff auf die Verkehrsbetriebe von Lausanne führt 5 Tage später immer noch zu Störungen</title>
+      <link>https://www.rts.ch/info/regions/vaud/2026/article/cyberattaque-contre-les-tl-perturbations-5-jours-plus-tard-29456209.html?rts_source=rss_t</link>
+      <guid isPermaLink="false">29456209</guid>
+      <description><![CDATA[<div><a href="https://www.rts.ch/info/regions/vaud/2026/article/cyberattaque-contre-les-tl-perturbations-5-jours-plus-tard-29456209.html?rts_source=rss_t" alt="La cyberattaque contre les transports lausannois entraîne encore des perturbations 5 jours plus tard"></a>Fünf Tage nach dem Cyberangriff, der die digitalen Plattformen und Anzeigen der öffentlichen Verkehrsmittel Lausanne (TL) störte am Mittwochs]]></description>
+      <pubDate>Mon, 21 Dec 2026 20:23:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Ausland] Machtwechsel in der Familie – Wer ist Saddam Haftar, der neue Machthaber im Osten Libyens?</title>
+      <link>https://www.srf.ch/news/international/nahost/machtwechsel-in-der-familie-wer-ist-saddam-haftar-der-neue-machthaber-im-osten-libyens</link>
+      <guid isPermaLink="false">urn:srf:article:01a2993b-9516-4628-933c-49417388c2f1</guid>
+      <description><![CDATA[Saddam Haftar tritt die Nachfolge seines Vaters an. Was das auch für Europa bedeutet, erklärt ein Journalist in Tunis.]]></description>
+      <pubDate>Mon, 21 Dec 2026 20:15:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Ausland] Unglück von 2020 – Haftbefehle nach Hafenexplosion in Beirut erlassen</title>
+      <link>https://www.srf.ch/news/international/unglueck-von-2020-haftbefehle-nach-hafenexplosion-in-beirut-erlassen</link>
+      <guid isPermaLink="false">urn:srf:article:01a299f1-76d8-9880-77cc-ff57fc40d149</guid>
+      <description><![CDATA[Neben Armeeangehörigen soll auch Ex-Präsident Michel Aoun strafrechtlich zur Verantwortung gezogen werden.]]></description>
+      <pubDate>Mon, 21 Dec 2026 19:20:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Die Polizeihütte bis zum Ende von Bô Noël «unbrauchbar»</title>
+      <link>https://www.20min.ch/fr/story/manif-gen-z-a-lausanne-le-chalet-de-la-police-hors-d-usage-jusqu-a-la-fin-de-bo-noel-103689511</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/manif-gen-z-a-lausanne-le-chalet-de-la-police-hors-d-usage-jusqu-a-la-fin-de-bo-noel-103689511</guid>
+      <description><![CDATA[Das Feuer brach am Samstag am Rande des nicht genehmigten Umzugs aus. Die Hütte war «geschlossen und es befand sich niemand im Inneren». Die Ursache des Feuers muss noch ermittelt werden.]]></description>
+      <pubDate>Mon, 21 Dec 2026 18:42:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>[RTS Vaud] Nach den Ausschreitungen in Lausanne fordern die Gewerbetreibenden Antworten und die Behörden verurteilen sie</title>
+      <link>https://www.rts.ch/info/regions/vaud/2026/article/lausanne-les-commercants-en-colere-apres-les-violences-de-samedi-29455983.html?rts_source=rss_t</link>
+      <guid isPermaLink="false">29455983</guid>
+      <description><![CDATA[<div><a href="https://www.rts.ch/info/regions/vaud/2026/article/lausanne-les-commercants-en-colere-apres-les-violences-de-samedi-29455983.html?rts_source=rss_t" alt="Après les déprédations à Lausanne, les commerçants exigent des réponses et les autorités condamnent"></a>Zwischen Wut und Verurteilungen häufen sich die Reaktionen am Montag nach den Akten von Vandalismus, die am Rande einer Demonstration begangen wurden</div>]]></description>
+      <pubDate>Mon, 21 Dec 2026 18:26:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Laufende Verschmutzung der Arve, Genf schützt sich</title>
+      <link>https://www.20min.ch/fr/story/haute-savoie-f-pollution-de-l-arve-en-cours-geneve-se-protege-103689551</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/haute-savoie-f-pollution-de-l-arve-en-cours-geneve-se-protege-103689551</guid>
+      <description><![CDATA[Diesen Montagmorgen hat sich in der Nähe von Cluses (F) ein Ölleck ereignet. In Genf wurden noch keine Kohlenwasserstoffe beobachtet, aber der Kanton sichert die Schilfgebiete der Rhone.]]></description>
+      <pubDate>Mon, 21 Dec 2026 17:33:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Marktbericht: Klares Plus zum Wochenstart</title>
+      <link>https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html</link>
+      <guid isPermaLink="false">8af38db9-d5e1-4d22-a931-e029159898e8</guid>
+      <description><![CDATA[Pünktlich zur Weihnachtswoche hat der Wind an der Börse wieder gedreht. Der DAX verbuchte seinen dritten Gewinntag in Folge. Auch Nachrichten deutscher Unternehmen weckten neue KI-Fantasie.]]></description>
+      <pubDate>Mon, 21 Dec 2026 17:33:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Wirtschaft] Tarifstreit – VW drohen ab Januar neue Streiks</title>
+      <link>https://www.srf.ch/news/wirtschaft/tarifstreit-vw-drohen-ab-januar-neue-streiks</link>
+      <guid isPermaLink="false">urn:srf:article:01a29963-aebb-4b0b-0d6f-6aff916195b8</guid>
+      <description><![CDATA[Nach zwei ergebnislosen Verhandlungsrunden hat die IG Metall den Weg für Warnstreiks freigemacht. Details sollen folgen.]]></description>
+      <pubDate>Mon, 21 Dec 2026 17:06:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Besonderes Adventsfenster – Hommage an Caran d’Ache: Berner gestaltet Schaufenster</title>
+      <link>https://www.srf.ch/news/schweiz/besonderes-adventsfenster-hommage-an-caran-d-ache-berner-gestaltet-schaufenster</link>
+      <guid isPermaLink="false">urn:srf:article:01a28452-eff2-1892-b866-23d07cfaffef</guid>
+      <description><![CDATA[Die Schaufenster der Genfer Schreibwarenfirma haben Generationen begeistert. Nun hat ein Berner eine Hommage gemacht.]]></description>
+      <pubDate>Mon, 21 Dec 2026 16:37:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Drei Schafe getötet in Charmoille: Wolf wird verdächtigt</title>
+      <link>https://www.20min.ch/fr/story/jura-trois-moutons-tues-a-charmoille-le-loup-est-suspecte-103689537</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/jura-trois-moutons-tues-a-charmoille-le-loup-est-suspecte-103689537</guid>
+      <description><![CDATA[In der Nacht von Samstag auf Sonntag wurden in Charmoille im Jura drei Schafe getötet und teilweise gefressen. Der Wolf könnte für den Angriff verantwortlich sein.]]></description>
+      <pubDate>Mon, 21 Dec 2026 16:34:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Wirtschaft] Nachfolger von Mario Irminger – Migros ernennt Thomas Eisele zum neuen CEO</title>
+      <link>https://www.srf.ch/news/wirtschaft/nachfolger-von-mario-irminger-migros-ernennt-thomas-eisele-zum-neuen-ceo</link>
+      <guid isPermaLink="false">urn:srf:article:01a29823-382e-edba-ef60-dcf8f2c30b8c</guid>
+      <description><![CDATA[Migros ernennt Thomas Eisele per 1. Juli 2027 zum CEO des Migros-Genossenschafts-Bundes.]]></description>
+      <pubDate>Mon, 21 Dec 2026 16:06:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Zehn-Millionen-Bahn – Eine Seilbahn bringt Blatten sicher durch den Winter</title>
+      <link>https://www.srf.ch/news/schweiz/zehn-millionen-bahn-eine-seilbahn-bringt-blatten-sicher-durch-den-winter</link>
+      <guid isPermaLink="false">urn:srf:article:01a297f4-cd61-20b9-9706-62a3f9caf776</guid>
+      <description><![CDATA[Anderthalb Jahre nach dem Bergsturz ermöglicht eine neue Seilbahn die Rückkehr nach Blatten – auch im Winter.]]></description>
+      <pubDate>Mon, 21 Dec 2026 15:55:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] «Zug der Gymnasiasten» abgesagt: SBB entschuldigen sich</title>
+      <link>https://www.20min.ch/fr/story/vaud-le-train-des-gymasiens-annule-les-cff-s-excusent-103689491</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/vaud-le-train-des-gymasiens-annule-les-cff-s-excusent-103689491</guid>
+      <description><![CDATA[Am Montagmorgen fuhr der gewohnte Zug der Gymnasiasten aus Etoy nicht. Die SBB räumen einen «Planungsfehler» ein.]]></description>
+      <pubDate>Mon, 21 Dec 2026 15:47:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Ursache unklar – Universitätsspital Genf kämpft mit IT-Ausfall</title>
+      <link>https://www.srf.ch/news/schweiz/ursache-unklar-universitaetsspital-genf-kaempft-mit-it-ausfall</link>
+      <guid isPermaLink="false">urn:srf:article:01a298e0-e559-5e45-c82f-379c34c9ecb3</guid>
+      <description><![CDATA[Wegen Informatikproblemen ist der Betrieb eingeschränkt. Das Spital kann derzeit nur Notfalloperationen durchführen.]]></description>
+      <pubDate>Mon, 21 Dec 2026 15:46:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Journal de Morges] Das Espace Culturel La Chaumière schliesst endgültig</title>
+      <link>https://journaldemorges.ch/actualite/culture/lespace-culturel-la-chaumiere-ferme-definitivement/</link>
+      <guid isPermaLink="false">https://journaldemorges.ch/actualite/culture/lespace-culturel-la-chaumiere-ferme-definitivement/</guid>
+      <description><![CDATA[Nach 14 Jahren Bestehen und fast 300 empfangenen Künstlern schliesst die Galerie La Chaumière in Montricher endgültig ihre Türen.]]></description>
+      <pubDate>Mon, 21 Dec 2026 15:08:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Ausland] Ausschreitungen in Israel – Journalistin: «Proteste sind keine Machtdemonstration Netanjahus»</title>
+      <link>https://www.srf.ch/news/international/nahost/ausschreitungen-in-israel-journalistin-proteste-sind-keine-machtdemonstration-netanjahus</link>
+      <guid isPermaLink="false">urn:srf:article:01a298a5-20d9-a88f-1ae7-386b485559d4</guid>
+      <description><![CDATA[In Israel wächst die Angst vor einem Bürgerkrieg. Eine Journalistin in Tel Aviv schildert die Stimmung im Land.]]></description>
+      <pubDate>Mon, 21 Dec 2026 15:08:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Europa] Mord an Journalist Hrant Dink: Neue Ermittlungen in der Türkei</title>
+      <link>https://www.tagesschau.de/ausland/europa/mord-dink-ermittlungen-100.html</link>
+      <guid isPermaLink="false">6790e09d-2db2-4d58-9216-4986afa3a390</guid>
+      <description><![CDATA[Vor fast 20 Jahren wurde der türkisch-armenische Journalist Dink in Istanbul erschossen. Ein damals minderjähriger Nationalist wurde dafür verurteilt. Doch nun sieht die türkische Justiz Anlass für neue Ermittlungen.]]></description>
+      <pubDate>Mon, 21 Dec 2026 15:01:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Wirtschaft] Cyberangriffe und Datenlecks – Galaxus: Hacker erbeuten weniger Kundendaten als angenommen</title>
+      <link>https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-galaxus-hacker-erbeuten-weniger-kundendaten-als-angenommen</link>
+      <guid isPermaLink="false">urn:srf:article:01a28390-9d49-1114-629e-84423122792b</guid>
+      <description><![CDATA[Durch einen Hackerangriff auf eine ehemalige Partnerfirma sind 36'000 Galaxus-Kundendaten abgeflossen.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:57:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>[RTS Vaud] Bedeutende neolithische Siedlung in der Waadtländer Gemeinde Pomy entdeckt</title>
+      <link>https://www.rts.ch/info/regions/vaud/2026/article/pomy-un-site-neolithique-majeur-de-6-000-ans-decouvert-29455856.html?rts_source=rss_t</link>
+      <guid isPermaLink="false">29455856</guid>
+      <description><![CDATA[Überreste eines neolithischen Dorfes wurden in Pomy im Nordwaadtland entdeckt. Radiokohlenstoffanalysen an Keramikfragmenten und Steinobjekten haben]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:56:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Erster Unfall für das Tram, acht Tage nach seiner Inbetriebnahme</title>
+      <link>https://www.20min.ch/fr/story/lausanne-premier-accident-pour-le-tram-huit-jours-apres-son-lancement-103689487</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/lausanne-premier-accident-pour-le-tram-huit-jours-apres-son-lancement-103689487</guid>
+      <description><![CDATA[Ein Zug ist in der Rue de Genève mit einem Auto kollidiert. Es sind keine Verletzten zu beklagen, aber ein Teil der Linie 5 musste unterbrochen werden.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:55:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] «Ich habe meinen Laden mit allen Kunden im Inneren verbarrikadiert!»</title>
+      <link>https://www.20min.ch/fr/story/la-manif-gen-z-degenere-j-ai-barricade-ma-boutique-avec-tous-les-clients-a-l-interieur-103689266</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/la-manif-gen-z-degenere-j-ai-barricade-ma-boutique-avec-tous-les-clients-a-l-interieur-103689266</guid>
+      <description><![CDATA[Am Samstag mischten sich in Lausanne rund hundert Randalierer unter einen nicht bewilligten Umzug von 400 Personen. Eine «schockierte» Ladenbesitzerin sagte, sie habe «an das Schlimmste gedacht».]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:55:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall</title>
+      <link>https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html</link>
+      <guid isPermaLink="false">f60e71cb-9710-4baf-8c4c-a4c1c8b11883</guid>
+      <description><![CDATA[Cyberattacken auf Finanzinstitute nehmen zu. Verbraucher sollten deshalb vorsichtshalber ausreichend Bargeld im Haushalt haben, rät Anneli Tuominen, Bankenaufseherin der Europäischen Zentralbank.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:53:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] «Assisted Driving» – Tesla bringt neuen Fahrassistenten in die Schweiz</title>
+      <link>https://www.srf.ch/news/schweiz/assisted-driving-tesla-bringt-neuen-fahrassistenten-in-die-schweiz</link>
+      <guid isPermaLink="false">urn:srf:article:01a298c6-1e85-7a49-d263-ce691b940837</guid>
+      <description><![CDATA[Es soll laut dem Unternehmen etwa beim Passieren von Kreuzungen oder beim Spurwechsel unterstützen.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:35:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>[RTS Vaud] Der Verlag TX Group verkauft das Gebäude der legendären Druckerei in Bussigny</title>
+      <link>https://www.rts.ch/info/regions/vaud/2026/article/vaud-tx-group-vend-l-ancienne-imprimerie-de-bussigny-29455785.html?rts_source=rss_t</link>
+      <guid isPermaLink="false">29455785</guid>
+      <description><![CDATA[Die Zürcher Mediengruppe TX Group hat am Montagmorgen bekannt gegeben, dass sie das Gebäude ihrer Druckerei in Bussigny im Kanton Waadt verkauft hat. Das Druckzentrum hatte]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:25:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Im Zuge des Stellenabbaus – Essenslieferant Just Eat Schweiz schliesst Sozialplan ab</title>
+      <link>https://www.srf.ch/news/schweiz/im-zuge-des-stellenabbaus-essenslieferant-just-eat-schweiz-schliesst-sozialplan-ab</link>
+      <guid isPermaLink="false">urn:srf:article:01a298dc-8314-edce-d41e-6b79140bf6ac</guid>
+      <description><![CDATA[Just Eat streicht in der Schweiz 373 Stellen. Für die betroffenen Mitarbeitenden liegt nun ein Sozialplan vor.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:18:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Ausland] Minister informiert – Mehrere mutmassliche russische Agenten in Polen gefasst</title>
+      <link>https://www.srf.ch/news/international/minister-informiert-mehrere-mutmassliche-russische-agenten-in-polen-gefasst</link>
+      <guid isPermaLink="false">urn:srf:article:01a298b8-fd1d-1d10-eb3f-09bd947da217</guid>
+      <description><![CDATA[Der Geheimdienst hat einen Brandanschlag verhindert, der mutmasslich von Russland in Auftrag gegeben wurde.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:13:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Telekom plant riesiges KI-Rechenzentrum</title>
+      <link>https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html</link>
+      <guid isPermaLink="false">c4b39bd8-c1ed-4bb1-af0e-a22c573ea842</guid>
+      <description><![CDATA[Auch in Europa denken Unternehmen und Politik mit Blick auf Künstliche Intelligenz mittlerweile in größeren Dimensionen. Die Deutsche Telekom will nun in Bayern ihre erste "KI-Gigafactory" errichten.]]></description>
+      <pubDate>Mon, 21 Dec 2026 13:45:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Europa] Nach Machtwechsel in Serbien: Ex-Ministerpräsident wegen Korruptionsvorwürfen verhaftet</title>
+      <link>https://www.tagesschau.de/ausland/europa/serbien-vucevic-verhaftet-korruption-100.html</link>
+      <guid isPermaLink="false">70bd00a8-bed2-4f18-89b0-e66cbba706aa</guid>
+      <description><![CDATA[Für Serbiens früheren Regierungschef Vucevic und weitere Verdächtige ist wegen Korruptionsvorwürfen U-Haft angeordnet worden. Bei den Ermittlungen geht es um mehr als 300.000 Euro und eine Straße, die nie gebaut wurde.]]></description>
+      <pubDate>Mon, 21 Dec 2026 13:44:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Ausland] Demokratie in Europa – «Menschheit geht den Bach runter, wenn starke Männer regieren»</title>
+      <link>https://www.srf.ch/news/international/demokratie-in-europa-menschheit-geht-den-bach-runter-wenn-starke-maenner-regieren</link>
+      <guid isPermaLink="false">urn:srf:article:01a29821-fdf7-82b5-bba7-2aecca3f1a9a</guid>
+      <description><![CDATA[Europa, einst eine Hochburg der Demokratie, wird zunehmend zum Krisenfall. Petra Bayr sieht die Politik in der Pflicht.]]></description>
+      <pubDate>Mon, 21 Dec 2026 13:39:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Nach der Bundesratswahl – Amaudruz wirft SVP gezielte Verhinderung ihrer Kandidatur vor</title>
+      <link>https://www.srf.ch/news/schweiz/nach-der-bundesratswahl-amaudruz-wirft-svp-gezielte-verhinderung-ihrer-kandidatur-vor</link>
+      <guid isPermaLink="false">urn:srf:article:01a292a2-0269-20b0-e3ef-9e17681a3ccf</guid>
+      <description><![CDATA[Die Genfer SVP-Nationalrätin fordert nach der turbulenten Bundesratswahl ein Debriefing.]]></description>
+      <pubDate>Mon, 21 Dec 2026 12:38:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Europa] Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder</title>
+      <link>https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html</link>
+      <guid isPermaLink="false">dea3d4c0-1531-4df3-ba19-77a648f63880</guid>
+      <description><![CDATA[Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.]]></description>
+      <pubDate>Mon, 21 Dec 2026 12:26:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Das Westschweizer Duo Ydil verzichtet wegen einer Verletzung auf das Finale</title>
+      <link>https://www.20min.ch/fr/story/m6-la-france-a-un-incroyable-talent-le-duo-neuchatelois-renonce-103689396</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/m6-la-france-a-un-incroyable-talent-le-duo-neuchatelois-renonce-103689396</guid>
+      <description><![CDATA[Die Neuenburger Voltigeure des Duos YDiL müssen auf das Finale von «La France a un incroyable talent» auf M6 verzichten. Diane Lou Pellaud hat sich schwer am Knie verletzt.]]></description>
+      <pubDate>Mon, 21 Dec 2026 12:19:50 GMT</pubDate>
     </item>
     <item>
       <title>[SRF Wissen] Geschenk des Himmels – Warum es ab heute abends länger hell bleibt</title>
@@ -22,11 +463,11 @@
       <pubDate>Mon, 21 Dec 2026 11:33:46 GMT</pubDate>
     </item>
     <item>
-      <title>[SRF Wirtschaft] Nachfolger von Mario Irminger – Migros ernennt Thomas Eisele zum neuen CEO</title>
-      <link>https://www.srf.ch/news/wirtschaft/nachfolger-von-mario-irminger-migros-ernennt-thomas-eisele-zum-neuen-ceo</link>
-      <guid isPermaLink="false">urn:srf:article:01a29823-382e-edba-ef60-dcf8f2c30b8c</guid>
-      <description><![CDATA[Migros ernennt Thomas Eisele per 1. Juli 2027 zum CEO des Migros-Genossenschafts-Bundes.]]></description>
-      <pubDate>Mon, 21 Dec 2026 10:46:04 GMT</pubDate>
+      <title>[Journal de Morges] Die Red Devils beenden das Jahr mit einer Niederlage</title>
+      <link>https://journaldemorges.ch/sports/omnisports/les-red-devils-terminent-lannee-par-une-defaite/</link>
+      <guid isPermaLink="false">https://journaldemorges.ch/sports/omnisports/les-red-devils-terminent-lannee-par-une-defaite/</guid>
+      <description><![CDATA[Bei ihrem letzten Spiel des Jahres sind die Red Devils an den Goldcoast Wallabies gescheitert. Ohne mehrere Stammspieler mussten die Morgiens ihre vierte Saisonniederlage hinnehmen.]]></description>
+      <pubDate>Mon, 21 Dec 2026 10:45:16 GMT</pubDate>
     </item>
     <item>
       <title>[SRF Schweiz] Jagdsaison – Wenn es im Wald plötzlich knallt – so verhalten Sie sich richtig</title>
@@ -78,11 +519,11 @@
       <pubDate>Mon, 21 Dec 2026 09:17:08 GMT</pubDate>
     </item>
     <item>
-      <title>[Tagesschau Wirtschaft] Marktbericht: DAX setzt Erholung fort</title>
-      <link>https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html</link>
-      <guid isPermaLink="false">8af38db9-d5e1-4d22-a931-e029159898e8</guid>
-      <description><![CDATA[Der DAX erholt sich zum Auftakt der Weihnachtswoche weiter. Experten trauen den Märkten nun wieder eine Jahresendrally zu - wenn auch in abgespeckter Form. Entscheidend könnten US-Inflationsdaten am Mittwoch sein.]]></description>
-      <pubDate>Mon, 21 Dec 2026 09:16:46 GMT</pubDate>
+      <title>[Journal de Morges] Forward erleidet historische Klatsche gegen den Tabellenführer</title>
+      <link>https://journaldemorges.ch/sports/omnisports/forward-subit-une-correction-historique-face-au-leader/</link>
+      <guid isPermaLink="false">https://journaldemorges.ch/sports/omnisports/forward-subit-une-correction-historique-face-au-leader/</guid>
+      <description><![CDATA[Das letzte Spiel des Jahres wurde für die Bulldogs zum Albtraum. Gegen den Tabellenführer der Meisterschaft kassierte Forward eine gewaltige Klatsche.]]></description>
+      <pubDate>Mon, 21 Dec 2026 09:09:31 GMT</pubDate>
     </item>
     <item>
       <title>[SRF Schweiz] Wintersport im Wandel – Flexibleres Skifahren: Wie Verbundpässe das Verhalten verändern</title>
@@ -97,6 +538,13 @@
       <guid isPermaLink="false">urn:srf:article:01a2410f-a34d-f410-66d1-299d967d650d</guid>
       <description><![CDATA[Bauern bekommen Geld von Nestlé, Lidl und Co. für klimagerechte Produkte. Doch das Projekt kommt erst langsam voran.]]></description>
       <pubDate>Mon, 21 Dec 2026 08:17:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Journal de Morges] Adam Messibah siegt durch K.o. in der ersten Runde</title>
+      <link>https://journaldemorges.ch/sports/omnisports/adam-messibah-simpose-par-ko-au-premier-round/</link>
+      <guid isPermaLink="false">https://journaldemorges.ch/sports/omnisports/adam-messibah-simpose-par-ko-au-premier-round/</guid>
+      <description><![CDATA[Zwei Jahre lang durch Verletzungen ausgebremst, scheint Adam Messibah wieder zurück im Geschäft zu sein. An diesem Wochenende siegte das Box-Talent aus Morges durch K.o. in der ersten Runde.]]></description>
+      <pubDate>Mon, 21 Dec 2026 08:07:04 GMT</pubDate>
     </item>
     <item>
       <title>[SRF Wirtschaft] Wegen Trockenheit – Pegel runter, Preise rauf: Panamakanal im weltweiten Fokus</title>
@@ -125,181 +573,6 @@
       <guid isPermaLink="false">urn:srf:article:01a29721-240b-334a-c622-f29ca0952e21</guid>
       <description><![CDATA[OpenAI hat die Nutzung eines internen KI-Modells gestoppt, da es in einem Projekt ein seltsames Eigenleben entwickelte.]]></description>
       <pubDate>Mon, 21 Dec 2026 06:09:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Umgang mit Touristenflut – Lauterbrunnen: Kirche mit Zeichen gegen Frust über Overtourism</title>
-      <link>https://www.srf.ch/news/schweiz/umgang-mit-touristenflut-lauterbrunnen-kirche-mit-zeichen-gegen-frust-ueber-overtourism</link>
-      <guid isPermaLink="false">urn:srf:article:01a23ca2-e65e-33c4-81b7-d14b9a6e8c3a</guid>
-      <description><![CDATA[Touristenmassen sorgen in Lauterbrunnen im Berner Oberland für Frust. Mit Segensgrüssen hält die Kirche dagegen.]]></description>
-      <pubDate>Mon, 21 Dec 2026 05:17:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Erhöhte Ansteckungsgefahr – Grippe und Covid: So lassen sich ältere Menschen schützen</title>
-      <link>https://www.srf.ch/news/dialog/erhoehte-ansteckungsgefahr-grippe-und-covid-so-lassen-sich-aeltere-menschen-schuetzen</link>
-      <guid isPermaLink="false">urn:srf:article:01a27f7a-a7e1-a8ba-6189-3e63d6629eb3</guid>
-      <description><![CDATA[Die Fallzahlen bei Grippe und Covid steigen. Fachleute rufen mit Blick auf die Festtage zu verstärkter Vorsicht auf.]]></description>
-      <pubDate>Mon, 21 Dec 2026 05:03:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>[20 Min Romandie] Die Polizei lenkt vom Slogan «ACAB» ab: Ein PR-Coup, der spaltet</title>
-      <link>https://www.20min.ch/fr/story/francesuisse-romande-la-police-detourne-le-slogan-acab-un-coup-de-com-qui-divise-103687617</link>
-      <guid isPermaLink="false">https://www.20min.ch/fr/story/francesuisse-romande-la-police-detourne-le-slogan-acab-un-coup-de-com-qui-divise-103687617</guid>
-      <description><![CDATA[Die französische Nationalpolizei hat das berühmte Anti-Polizei-Akronym recycelt. Die Waadtländer Antirassismus-Koalition ist empört. Ein UDC-Abgeordneter sieht darin ein «interessantes» Manöver.]]></description>
-      <pubDate>Mon, 21 Dec 2026 05:02:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Europa] Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus</title>
-      <link>https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html</link>
-      <guid isPermaLink="false">a42ed2c1-e20b-4e31-a9f2-5eddcb9b3907</guid>
-      <description><![CDATA[Die Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artilleriegeschosse gebraucht. Nach der Explosion in Serbien hat Polen den Schutz der Fabrik verstärkt. Von Palina Milling.]]></description>
-      <pubDate>Mon, 21 Dec 2026 02:27:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Europa] Brisante Wende im griechischen Abhörskandal</title>
-      <link>https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html</link>
-      <guid isPermaLink="false">9a2cbcf2-354d-4465-9a4f-f313d8fe6f2b</guid>
-      <description><![CDATA[Politiker, Journalisten und Militärs sind in Griechenland Opfer von Abhör-Aktionen mit der Spähsoftware Predator geworden. Die Regierung hat eine staatliche Beteiligung stets bestritten. Nun gibt es eine brisante Wende. Von Moritz Pompl.]]></description>
-      <pubDate>Mon, 21 Dec 2026 00:58:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Ausland] 20 Tote bei Lampedusa – Zentrale Mittelmeerroute bleibt tödlich für Migranten aus Afrika</title>
-      <link>https://www.srf.ch/news/international/20-tote-bei-lampedusa-zentrale-mittelmeerroute-bleibt-toedlich-fuer-migranten-aus-afrika</link>
-      <guid isPermaLink="false">urn:srf:article:01a293fb-016a-f382-d501-1a877f492932</guid>
-      <description><![CDATA[Weniger Menschen wagen die Überfahrt nach Italien. Für viele endet sie dennoch tödlich – wie jüngst vor Lampedusa.]]></description>
-      <pubDate>Sun, 20 Dec 2026 20:09:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>[RTS Vaud] Nach den Ausschreitungen in Lausanne befürchten Waadtländer Gendarmen eine Radikalisierung der Demonstrationen</title>
-      <link>https://www.rts.ch/info/regions/vaud/2026/article/manifestation-gen-z-a-lausanne-enquete-ouverte-pour-emeute-29454143.html?rts_source=rss_t</link>
-      <guid isPermaLink="false">29454143</guid>
-      <description><![CDATA[Nach der am Samstag in Lausanne nicht bewilligten Demonstration, die von Gewalttätigkeiten geprägt war, zeigt sich der Präsident der Berufsvereinigung besorgt.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:18:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Ortsübliche Vergleichsmiete – Wieso Jüngere von Mietzinserhöhungen besonders betroffen sind</title>
-      <link>https://www.srf.ch/news/dialog/ortsuebliche-vergleichsmiete-wieso-juengere-von-mietzinserhoehungen-besonders-betroffen-sind</link>
-      <guid isPermaLink="false">urn:srf:article:01a28974-3c2d-5556-8460-48be69794333</guid>
-      <description><![CDATA[Mieterhöhungen wegen «Anpassung an die ortsüblichen Mieten» sind häufig und legal. Jüngere betrifft das besonders hart.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:18:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Ausland] Seltenes Statement – Melania Trump wehrt sich gegen Spekulationen zu Epstein</title>
-      <link>https://www.srf.ch/news/international/seltenes-statement-melania-trump-wehrt-sich-gegen-spekulationen-zu-epstein</link>
-      <guid isPermaLink="false">urn:srf:article:01a2946d-ed18-7042-fa52-990dd0aba79d</guid>
-      <description><![CDATA[Der Republikaner Thomas Massie sagte in einem Podcast, dass in den Akten etwas «Peinliches» über die First Lady stehe.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:40:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Ausland] Massenvernichtungswaffen – OPCW-Chefin: «Chemiewaffen dürfen nicht normalisiert werden»</title>
-      <link>https://www.srf.ch/news/international/massenvernichtungswaffen-opcw-chefin-chemiewaffen-duerfen-nicht-normalisiert-werden</link>
-      <guid isPermaLink="false">urn:srf:article:01a288a6-cb43-547e-1282-826b1414c890</guid>
-      <description><![CDATA[Der Einsatz von Chemiewaffen ist verboten. Doch selbst die Drohung damit birgt laut OPCW-Chefin Dallafior Gefahren.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:06:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Europa] Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands</title>
-      <link>https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html</link>
-      <guid isPermaLink="false">d5f8d712-cecf-4c9a-a646-7e1f38e2fe2b</guid>
-      <description><![CDATA[War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:01:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Ersatzwahl im Tessin – SVP-Nationalrat Paolo Pamini will Chiesas Ständeratssitz</title>
-      <link>https://www.srf.ch/news/schweiz/ersatzwahl-im-tessin-svp-nationalrat-paolo-pamini-will-chiesas-staenderatssitz</link>
-      <guid isPermaLink="false">urn:srf:article:01a29435-db97-5be0-c979-04dd07f0a686</guid>
-      <description><![CDATA[Der 49-jährige Nationalrat will in die kleine Kammer wechseln. Lega-Regierungsrat Gobbi verzichtet auf eine Kandidatur.]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:54:34 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Appenzeller Kulturgut – Zipfelchappen lismen: Wie Frauen das Handwerk erhalten</title>
-      <link>https://www.srf.ch/news/schweiz/appenzeller-kulturgut-zipfelchappen-lismen-wie-frauen-das-handwerk-erhalten</link>
-      <guid isPermaLink="false">urn:srf:article:01a278a0-b61f-5542-f499-dc3ef53fb7bc</guid>
-      <description><![CDATA[Im Appenzellerland lismen Frauen seit langer Zeit Zipfelchappen. Warum hat gerade Appenzell diese Tradition?]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:42:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Ausland] Gewalt gegen neue Regierung – Netanjahus Rhetorik dient nur ihm selbst – aber nicht Israel</title>
-      <link>https://www.srf.ch/news/international/nahost/gewalt-gegen-neue-regierung-netanjahus-rhetorik-dient-nur-ihm-selbst-aber-nicht-israel</link>
-      <guid isPermaLink="false">urn:srf:article:01a2939d-9202-b7e6-51f6-2b4417b17d94</guid>
-      <description><![CDATA[Benjamin Netanjahu ist nicht bereit, sich mit dem Machtwechsel abzufinden. Seine Rhetorik facht Hass und Gewalt an.]]></description>
-      <pubDate>Sun, 20 Dec 2026 15:24:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Wissen] Wildtierkrankheit – Immer mehr Füchse infizieren sich mit hochansteckender Räude</title>
-      <link>https://www.srf.ch/news/dialog/wildtierkrankheit-immer-mehr-fuechse-infizieren-sich-mit-hochansteckender-raeude</link>
-      <guid isPermaLink="false">urn:srf:article:01a2847d-ea47-29bb-d5d7-292f3286e6e0</guid>
-      <description><![CDATA[Die Fuchsräude breitet sich in der Schweiz aus. Für Füchse ist sie oft tödlich, doch auch Hunde können sich anstecken.]]></description>
-      <pubDate>Sun, 20 Dec 2026 15:23:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Journal de Morges] Mahlzeiten, um die Einsamkeit an Weihnachten zu brechen</title>
-      <link>https://journaldemorges.ch/actualite/societe/des-repas-pour-briser-la-solitude-de-noel/</link>
-      <guid isPermaLink="false">https://journaldemorges.ch/actualite/societe/des-repas-pour-briser-la-solitude-de-noel/</guid>
-      <description />
-      <pubDate>Sun, 20 Dec 2026 15:00:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Schneelage in der Schweiz – Viel Neuschnee im Süden – wo gibt es weisse Weihnachten?</title>
-      <link>https://www.srf.ch/news/schweiz/schneelage-in-der-schweiz-viel-neuschnee-im-sueden-wo-gibt-es-weisse-weihnachten</link>
-      <guid isPermaLink="false">urn:srf:article:01a29363-42bb-6fba-f51b-dced776507be</guid>
-      <description><![CDATA[Es schneit und schneit im Süden, die Lawinengefahr ist gross. Dazu gesellt sich die Frage: Gibt es weisse Weihnachten?]]></description>
-      <pubDate>Sun, 20 Dec 2026 14:55:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Wirtschaft] Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?</title>
-      <link>https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html</link>
-      <guid isPermaLink="false">e1854c18-4be0-4ef7-9624-52cafa852f1e</guid>
-      <description><![CDATA[Mehr als 850 Netzbetreiber bringen in Deutschland den Strom in jeden Haushalt - historisch gewachsen und oft ineffizient. Kooperationen und Fusionen könnten die Kosten für Verbraucher senken. Doch es gibt auch Bedenken. Von Steffen Clement.]]></description>
-      <pubDate>Sun, 20 Dec 2026 14:23:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>[RTS Vaud] Valérie Zonca behält den zweiten Sitz der Grünen im Gemeinderat von Vevey</title>
-      <link>https://www.rts.ch/info/regions/vaud/2026/article/vevey-valerie-zonca-elue-les-verts-conservent-leur-siege-29454041.html?rts_source=rss_t</link>
-      <guid isPermaLink="false">29454041</guid>
-      <description><![CDATA[Die Grüne Valérie Zonca hat am Sonntag die Ersatzwahl in den Gemeinderat von Vevey (VD) gewonnen. Damit kann ihre Partei ihren Sitz verteidigen.]]></description>
-      <pubDate>Sun, 20 Dec 2026 14:22:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>[20 Min Romandie] «Wegen ihrer IT-Probleme werden wir uns verschulden»</title>
-      <link>https://www.20min.ch/fr/story/chomage-on-va-s-endetter-a-cause-de-leurs-problemes-informatiques-103686933</link>
-      <guid isPermaLink="false">https://www.20min.ch/fr/story/chomage-on-va-s-endetter-a-cause-de-leurs-problemes-informatiques-103686933</guid>
-      <description><![CDATA[Bern hat an diesem Mittwoch die Ergebnisse seiner neuen Plattform für die Auszahlung der Arbeitslosenversicherung vorgestellt. Ein erstes Jahr, das von Pannen erschüttert wurde. Nutzer berichten.]]></description>
-      <pubDate>Sun, 20 Dec 2026 13:28:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Ausland] US-Strategie im Irankrieg – US-Soldaten in Golf-Hotels: Amnesty erhebt schwere Vorwürfe</title>
-      <link>https://www.srf.ch/news/international/us-strategie-im-irankrieg-us-soldaten-in-golf-hotels-amnesty-erhebt-schwere-vorwuerfe</link>
-      <guid isPermaLink="false">urn:srf:article:01a28401-63d7-a91b-b8d2-356d1a6f9121</guid>
-      <description><![CDATA[Im Krieg gegen den Iran brachten die USA Soldaten in Hotels am Golf unter. Laut Amnesty gefährdete das Zivilisten.]]></description>
-      <pubDate>Sun, 20 Dec 2026 13:02:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Wissen] Sprachsteuerung und KI – Stimme bedient Maus und Tastatur – ein Selbstversuch mit Skydive</title>
-      <link>https://www.srf.ch/news/schweiz/sprachsteuerung-und-ki-stimme-bedient-maus-und-tastatur-ein-selbstversuch-mit-skydive</link>
-      <guid isPermaLink="false">urn:srf:article:01a284f5-0482-b884-03e0-1642d488fe56</guid>
-      <description><![CDATA[OpenAI hat eine neue Funktion vorgestellt, mit der die KI Maus und Tastatur blitzschnell steuert. Und die beeindruckt.]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:42:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Gesellschaft] Ausstellung «Future Fashion» – Mode der Zukunft: Weniger Verschleiss, mehr Kreativität</title>
-      <link>https://www.srf.ch/kultur/gesellschaft-religion/ausstellung-future-fashion-mode-der-zukunft-weniger-verschleiss-mehr-kreativitaet</link>
-      <guid isPermaLink="false">urn:srf:article:01a28914-b3bb-8814-5e9a-d09dad417f0e</guid>
-      <description><![CDATA[Eine Ausstellung im Kornhausforum in Bern stellt nachhaltige lokale Mode vor.]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:22:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Wirtschaft] Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut</title>
-      <link>https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html</link>
-      <guid isPermaLink="false">ed5b6459-62a3-4980-abcc-6b9bfee63497</guid>
-      <description><![CDATA[Für den Einzelhandel ist es die wichtigste Zeit im Jahr - aber auch diesmal sind viele Händler vom Weihnachtsgeschäft enttäuscht. Einige von ihnen hoffen allerdings noch auf Käufe in letzter Minute.]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:21:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Wissen] Locus coeruleus – Der «blaue Kern» im Gehirn, der mentale Zustände steuert</title>
-      <link>https://www.srf.ch/news/dialog/locus-coeruleus-der-blaue-kern-im-gehirn-der-mentale-zustaende-steuert</link>
-      <guid isPermaLink="false">urn:srf:article:01a28462-a33e-fb9a-e26c-2f14b12ad0ca</guid>
-      <description><![CDATA[Das Gehirn wechselt ständig seinen Zustand. Forschenden ist es gelungen, eine Signatur dieser Wechsel zu identifizieren.]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:16:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
