@@ -5,28 +5,107 @@
     <link>https://script.google.com/macros/s/AKfycbz6SvTID90HKEdEWHahliKtZZxXUkzuV6VOIh6OltxPFDQJ-GQH/exec</link>
     <description>KI-gefilterter Newsfeed aus dem Google Sheet Schweiz</description>
     <language>de</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:30:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:58:39 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
-      <title>[Tagesschau Europa] Finnland meldet Luftraumverletzung durch Russland</title>
-      <link>https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html</link>
-      <guid isPermaLink="false">f9cde4d9-ff88-4038-ba66-7b23741babff</guid>
-      <description><![CDATA[Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.]]></description>
-      <pubDate>Sat, 26 Dec 2026 02:51:00 GMT</pubDate>
+      <title>[20 Min Romandie] Pokémon, Grittina und Raclette: Das sind die Weihnachts-Bestseller</title>
+      <link>https://www.20min.ch/fr/story/migros-pokemon-grittina-et-raclette-voici-les-best-sellers-de-noel-103691898</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/migros-pokemon-grittina-et-raclette-voici-les-best-sellers-de-noel-103691898</guid>
+      <description><![CDATA[Der Händler hat die vor dem Fest am stärksten nachgefragten Produkte enthüllt. Die verkauften Mengen wurden jedoch nicht genannt.]]></description>
+      <pubDate>Sat, 26 Dec 2026 11:40:22 GMT</pubDate>
     </item>
     <item>
-      <title>[Tagesschau Europa] Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben</title>
-      <link>https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html</link>
+      <title>[SRF Ausland] US-Kriegsschiff vor Kuba – «Maritime und amphibische Übungen»: US-Militär halt sich bedeckt</title>
+      <link>https://www.srf.ch/news/international/us-kriegsschiff-vor-kuba-maritime-und-amphibische-uebungen-us-militaer-halt-sich-bedeckt</link>
+      <guid isPermaLink="false">urn:srf:article:01a2b209-60f8-530d-1a2d-3045220e1197</guid>
+      <description><![CDATA[Nach Berichten über die Sichtung eines US-Kriegsschiffes vor Kuba reagiert das US-Militär ausweichend auf Nachfragen.]]></description>
+      <pubDate>Sat, 26 Dec 2026 11:25:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Ausland] Religiöse Toleranz – Es geht auch anders: Albaniens Religionsfrieden</title>
+      <link>https://www.srf.ch/news/international/religioese-toleranz-es-geht-auch-anders-albaniens-religionsfrieden</link>
+      <guid isPermaLink="false">urn:srf:article:01a28890-2c7d-c63d-feef-8fbaab3ac6dc</guid>
+      <description><![CDATA[Muslime und Christen leben in Albanien friedlich miteinander. Wie gelingt hier, was anderswo scheitert?]]></description>
+      <pubDate>Sat, 26 Dec 2026 10:20:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Ausland] Ausbruch ausser Kontrolle – Mehr als 7000 Ebola-Tote in Kongo-Kinshasa</title>
+      <link>https://www.srf.ch/news/international/ausbruch-ausser-kontrolle-mehr-als-7000-ebola-tote-in-kongo-kinshasa</link>
+      <guid isPermaLink="false">urn:srf:article:01a2b1b8-eeca-59d5-0436-d3e11025c503</guid>
+      <description><![CDATA[Fast 14'000 bestätigte Fälle wurden in acht Provinzen registriert. Am schwersten betroffen ist die Provinz Nord-Kivu.]]></description>
+      <pubDate>Sat, 26 Dec 2026 10:05:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Europa] Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an</title>
+      <link>https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html</link>
       <guid isPermaLink="false">5d163509-e54d-463a-bdd7-28e26b5a778e</guid>
-      <description><![CDATA[Die kurze Waffenruhe in der Ukraine ist erst seit wenigen Stunden vorbei - und schon schlagen russische Raketen wieder in der Hauptstadt Kiew ein. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Bomben gegeben.]]></description>
-      <pubDate>Sat, 26 Dec 2026 02:50:56 GMT</pubDate>
+      <description><![CDATA[Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.]]></description>
+      <pubDate>Sat, 26 Dec 2026 09:18:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Rattenplage in der Schweiz? – Weshalb Menschen die Ausbreitung der Ratten beschleunigen</title>
+      <link>https://www.srf.ch/news/schweiz/rattenplage-in-der-schweiz-weshalb-menschen-die-ausbreitung-der-ratten-beschleunigen</link>
+      <guid isPermaLink="false">urn:srf:article:01a29d1d-f060-b0fb-2c75-f09a4b743a55</guid>
+      <description><![CDATA[Ratten werden an neuen Orten gesichtet – wohl wegen der Trockenheit. Das muss nichts Schlimmes sein, so die Expertin.]]></description>
+      <pubDate>Sat, 26 Dec 2026 09:10:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>[RTS Vaud] Zivilfahnder in den öffentlichen Verkehrsmitteln von Lausanne, ein als erfolgreich eingestufter Test</title>
+      <link>https://www.rts.ch/info/regions/vaud/2026/article/lausanne-le-test-des-controleurs-en-civil-juge-concluant-29459391.html?rts_source=rss_t</link>
+      <guid isPermaLink="false">29459391</guid>
+      <description><![CDATA[<div><a href="https://www.rts.ch/info/regions/vaud/2026/article/lausanne-le-test-des-controleurs-en-civil-juge-concluant-29459391.html?rts_source=rss_t" alt="Des contrôleurs en civil dans les transports publics lausannois, un test jugé concluant"></a>Seit dem letzten Frühling patrouillieren Kontrolleure in Zivilkleidung in den Verkehrsbetrieben von Lausanne (tl). In der Testphase ist dies ein neu]]></description>
+      <pubDate>Sat, 26 Dec 2026 08:57:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Zehn Restaurants, in die man Kinder während der Ferien mitnehmen kann</title>
+      <link>https://www.20min.ch/fr/story/suisse-romande-dix-restaurants-ou-emmener-les-enfants-pendant-les-vacances-103687260</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/suisse-romande-dix-restaurants-ou-emmener-les-enfants-pendant-les-vacances-103687260</guid>
+      <description><![CDATA[Spielzimmer, Bowling oder Kindermenüs: TheFork hat zehn Restaurants in der französischsprachigen Schweiz ausgewählt, die man in den Ferien mit der Familie entdecken kann.]]></description>
+      <pubDate>Sat, 26 Dec 2026 08:32:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren</title>
+      <link>https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html</link>
+      <guid isPermaLink="false">e244f1aa-96db-44dd-8924-54d1d14eaea4</guid>
+      <description><![CDATA[Ramen, Sushi, Matcha: Japanische Ess- und Trinkkultur ist weltweit verbreitet. Nun versuchen sich Winzer in dem ostasiatischen Land mit Wein aus besonders klimaresistenten Trauben. Von Thorsten Iffland.]]></description>
+      <pubDate>Sat, 26 Dec 2026 07:31:31 GMT</pubDate>
     </item>
     <item>
       <title>[Tagesschau Europa] Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte</title>
       <link>https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html</link>
       <guid isPermaLink="false">feaa6bf9-14a0-4bd6-8fe8-572e339e3c90</guid>
       <description><![CDATA[Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.]]></description>
-      <pubDate>Fri, 25 Dec 2026 23:53:00 GMT</pubDate>
+      <pubDate>Sat, 26 Dec 2026 07:21:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Ausland] Die Welt in Unordnung – Kriege, Krisen und Konflikte – und ein bisschen Hoffnung</title>
+      <link>https://www.srf.ch/news/international/die-welt-in-unordnung-kriege-krisen-und-konflikte-und-ein-bisschen-hoffnung</link>
+      <guid isPermaLink="false">urn:srf:article:01a29de0-1012-8bf8-818e-ad6c6f75cc55</guid>
+      <description><![CDATA[Weltweit hoffen Menschen auf ein Ende der zahllosen Konflikte. Die Friedensforscherin Dana Landau sagt, was es braucht.]]></description>
+      <pubDate>Sat, 26 Dec 2026 06:52:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] «Ich nahm mir einen Stuhl, um auf die Feuerwehr oder den Tod zu warten»</title>
+      <link>https://www.20min.ch/fr/video/drame-de-crans-montana-j-ai-pris-une-chaise-pour-attendre-les-pompiers-ou-la-mort-103691407</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/video/drame-de-crans-montana-j-ai-pris-une-chaise-pour-attendre-les-pompiers-ou-la-mort-103691407</guid>
+      <description><![CDATA[Agata, 16 Jahre alt, und Bachar, 18 Jahre alt, feierten im Café Le Constellation. Philippe war vorbeigekommen, um nach seinem Sohn zu sehen. Als das Feuer ausbricht, drängen die Gäste zur Treppe. Ihnen bleiben 70 Sekunden, bevor alles Feuer fängt und der Rauch ihnen die Luft zum Atmen nimmt.
+<br><br>
+20 Minutes hat Überlebende das ganze Jahr über nach dieser Nacht begleitet, in der das Feuer 41 Tote und 115 Ver]]></description>
+      <pubDate>Sat, 26 Dec 2026 06:04:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Wissen] Filmcheck – Harry Potters Tarnumhang: Wie realistisch ist Unsichtbarkeit?</title>
+      <link>https://www.srf.ch/wissen/technik/filmcheck-harry-potters-tarnumhang-wie-realistisch-ist-unsichtbarkeit</link>
+      <guid isPermaLink="false">urn:srf:article:01a2794f-aed4-a483-dd83-9ae18fb1fc0a</guid>
+      <description><![CDATA[Neue Harry-Potter-Serie: Ein Forscher erklärt, warum Harrys Tarnumhang vorerst Magie bleibt.]]></description>
+      <pubDate>Sat, 26 Dec 2026 06:02:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Europa] Finnland meldet Luftraumverletzung durch Russland</title>
+      <link>https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html</link>
+      <guid isPermaLink="false">f9cde4d9-ff88-4038-ba66-7b23741babff</guid>
+      <description><![CDATA[Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.]]></description>
+      <pubDate>Sat, 26 Dec 2026 02:51:00 GMT</pubDate>
     </item>
     <item>
       <title>[20 Min Romandie] Nach Weihnachten auf dem Balkon, Chancen auf Neujahr im Flockenkleid</title>
@@ -104,69 +183,6 @@
       <guid isPermaLink="false">urn:srf:article:01a2a252-663a-459c-38d7-8ea2f95440ca</guid>
       <description><![CDATA[Die E-Velos mit den XXL-Reifen werden immer beliebter. Manche Modelle lassen sich mit wenigen Handgriffen entdrosseln.]]></description>
       <pubDate>Fri, 25 Dec 2026 14:04:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Ausland] Überschwemmungen – Mindestens 115 Tote nach schwerem Regen in Kongo-Kinshasa</title>
-      <link>https://www.srf.ch/news/international/ueberschwemmungen-mindestens-115-tote-nach-schwerem-regen-in-kongo-kinshasa</link>
-      <guid isPermaLink="false">urn:srf:article:01a2acb8-3ddf-4241-8ae8-5e07ed67677a</guid>
-      <description><![CDATA[In Kinshasa sind nach tagelangen Regenfällen drei Flüsse über die Ufer getreten. Mindestens 115 Menschen starben.]]></description>
-      <pubDate>Fri, 25 Dec 2026 11:53:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Europa] Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde</title>
-      <link>https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html</link>
-      <guid isPermaLink="false">4728faee-b9e5-4cf6-aa98-7b8f014e5b1b</guid>
-      <description><![CDATA[Papst Leo XIV. sieht die Menschheit durch Kriege und Unrecht bedroht - aber auch durch Gefahren von Künstlicher Intelligenz. In seiner Weihnachtspredigt forderte er, Menschlichkeit als Maßstab zu nutzen - und nicht Effizienz.]]></description>
-      <pubDate>Fri, 25 Dec 2026 11:45:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>[RTS Vaud] Der Weihnachtsmann hat seine Geschenke an die jungen Patienten des CHUV verteilt</title>
-      <link>https://www.rts.ch/info/regions/vaud/2026/article/chuv-le-pere-noel-rend-visite-aux-enfants-hospitalises-29458994.html?rts_source=rss_t</link>
-      <guid isPermaLink="false">29458994</guid>
-      <description><![CDATA[<div><a href="https://www.rts.ch/info/regions/vaud/2026/article/chuv-le-pere-noel-rend-visite-aux-enfants-hospitalises-29458994.html?rts_source=rss_t" alt="Le Père Noël a distribué ses cadeaux aux jeunes patients du CHUV"></a>Der Weihnachtsmann machte am Freitag für seine traditionelle Tournee Halt am CHUV in Lausanne. Mit seinem Rollkoffer voller Pakete durchquerte er die Abteilung für Neonatologie e]]></description>
-      <pubDate>Fri, 25 Dec 2026 10:55:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>[20 Min Romandie] Sie mobilisieren sich nach der Streichung der EMS-Bushaltestelle</title>
-      <link>https://www.20min.ch/fr/story/geneve-ils-se-mobilisent-apres-la-suppression-de-l-arret-de-bus-de-l-ems-103691658</link>
-      <guid isPermaLink="false">https://www.20min.ch/fr/story/geneve-ils-se-mobilisent-apres-la-suppression-de-l-arret-de-bus-de-l-ems-103691658</guid>
-      <description><![CDATA[In Cologny (GE) ruft eine Änderung des Busnetzes Bedenken hinsichtlich der Autonomie von Senioren hervor. Eine Petition wurde von Anwohnern eingereicht.]]></description>
-      <pubDate>Fri, 25 Dec 2026 09:49:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Wissen] Innovation und Forschung – Schweizer Innovationen: Von Mikrobots bis Flugtreibstoff</title>
-      <link>https://www.srf.ch/news/dialog/innovation-und-forschung-schweizer-innovationen-von-mikrobots-bis-flugtreibstoff</link>
-      <guid isPermaLink="false">urn:srf:article:01a29d6d-62d3-31f4-91bb-13cb157f1d4b</guid>
-      <description><![CDATA[Schweizer Forschungsteams haben 2026 überraschende Entwicklungen präsentiert. Sechs Beispiele.]]></description>
-      <pubDate>Fri, 25 Dec 2026 09:46:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Ausland] Weihnachten in Kosovo – Wo Muslime üppig Weihnachten feiern</title>
-      <link>https://www.srf.ch/news/international/weihnachten-in-kosovo-wo-muslime-ueppig-weihnachten-feiern</link>
-      <guid isPermaLink="false">urn:srf:article:01a2a243-30d0-523d-5d90-265ecac1c816</guid>
-      <description><![CDATA[Im Kosovo leben über 93 Prozent Muslime. Doch sie feiern Weihnachten mit viel Leidenschaft und Lichterglanz.]]></description>
-      <pubDate>Fri, 25 Dec 2026 08:52:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Wirtschaft] Harry Potter kehrt zurück - diesmal als Serie</title>
-      <link>https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html</link>
-      <guid isPermaLink="false">61a77404-775d-4e53-8d50-8686e5b1df99</guid>
-      <description><![CDATA[30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.]]></description>
-      <pubDate>Fri, 25 Dec 2026 07:17:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Preise an Zapfsäulen sinken – Treibstoffversorgung: Lage in der Schweiz entspannt sich</title>
-      <link>https://www.srf.ch/news/schweiz/preise-an-zapfsaeulen-sinken-treibstoffversorgung-lage-in-der-schweiz-entspannt-sich</link>
-      <guid isPermaLink="false">urn:srf:article:01a2abf9-aad7-5c0d-4baf-d870137935b7</guid>
-      <description><![CDATA[Wegen Lieferengpässen musste der Bund mehrfach Dieselreserven freigeben. Nun hat sich die Situation entspannt.]]></description>
-      <pubDate>Fri, 25 Dec 2026 07:17:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Ausland] Drohkulisse gegen Kuba – Trump erhöht Druck auf Kuba und lässt Militärschlag offen</title>
-      <link>https://www.srf.ch/news/international/drohkulisse-gegen-kuba-trump-erhoeht-druck-auf-kuba-und-laesst-militaerschlag-offen</link>
-      <guid isPermaLink="false">urn:srf:article:01a2abe5-530e-874f-b209-ddf4810a47a6</guid>
-      <description><![CDATA[Die Spannungen zwischen den USA und Kuba nehmen zu. Trump lässt eine Militäraktion offen, Havanna bereitet sich vor.]]></description>
-      <pubDate>Fri, 25 Dec 2026 06:43:15 GMT</pubDate>
     </item>
   </channel>
 </rss>
