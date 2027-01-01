@@ -5,14 +5,98 @@
     <link>https://script.google.com/macros/s/AKfycbz6SvTID90HKEdEWHahliKtZZxXUkzuV6VOIh6OltxPFDQJ-GQH/exec</link>
     <description>KI-gefilterter Newsfeed aus dem Google Sheet Schweiz</description>
     <language>de</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:30:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:58:39 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
-      <title>[SRF Schweiz] Silvesterticker – Neujahrsfeier an Copacabana ++ New York zählt die Minuten runter</title>
-      <link>https://www.srf.ch/news/schweiz/silvesterticker-neujahrsfeier-an-copacabana-new-york-zaehlt-die-minuten-runter</link>
+      <title>[SRF Schweiz] Tragödie von Crans-Montana – Jetzt live: Pressekonferenz mit Cassis und Darbellay</title>
+      <link>https://www.srf.ch/news/schweiz/tragoedie-von-crans-montana-jetzt-live-pressekonferenz-mit-cassis-und-darbellay</link>
+      <guid isPermaLink="false">urn:srf:article:01a2c71a-ff9a-581f-d678-cfd55d897d76</guid>
+      <description><![CDATA[Heute jährt sich die Brandkatastrophe von Crans-Montana zum ersten Mal. Wir halten Sie im Ticker auf dem Laufenden.]]></description>
+      <pubDate>Fri, 01 Jan 2027 11:46:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Nach Auslaufen des "Tankrabatts" - Preise für Benzin und Diesel gestiegen</title>
+      <link>https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html</link>
+      <guid isPermaLink="false">b4b47366-71a1-408d-b5dd-caa40f6175cb</guid>
+      <description><![CDATA[Tanken ist mit Beginn des Jahres teurer geworden. Der sogenannte Tankrabatt und die 12-Uhr-Regel sind mit dem Jahreswechsel ausgelaufen. Die Reaktion an den Tankstellen folgt prompt.]]></description>
+      <pubDate>Fri, 01 Jan 2027 11:09:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Neues Namensrecht ab 2027 – Der Doppelname ist zurück – bringt er nun Gleichstellung?</title>
+      <link>https://www.srf.ch/radio-srf-1/mundart/neues-namensrecht-ab-2027-der-doppelname-ist-zurueck-bringt-er-nun-gleichstellung</link>
+      <guid isPermaLink="false">urn:srf:article:01a2c771-db1d-ddc0-c4ea-d80ad3f64ff1</guid>
+      <description><![CDATA[Nach der Abschaffung vor 14 Jahren ist der Doppelname wieder möglich. Wie werden sich Ehepaare künftig nennen?]]></description>
+      <pubDate>Fri, 01 Jan 2027 10:50:51 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Der Schnee spielt auf den Strassen des Kantons Streiche</title>
+      <link>https://www.20min.ch/fr/story/fribourg-la-neige-joue-des-mauvais-tours-sur-les-routes-du-canton-103695133</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/fribourg-la-neige-joue-des-mauvais-tours-sur-les-routes-du-canton-103695133</guid>
+      <description><![CDATA[Ein Fussgänger und ein Rollerfahrer bekamen den Schneefall auf den Strassen des Kantons beim Jahreswechsel zu spüren. Die Polizei erinnert an die zu ergreifenden Massnahmen.]]></description>
+      <pubDate>Fri, 01 Jan 2027 10:27:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Ausland] Beliebte illegale Droge – Warum immer mehr Kokain nach Europa gelangt</title>
+      <link>https://www.srf.ch/news/dialog/beliebte-illegale-droge-warum-immer-mehr-kokain-nach-europa-gelangt</link>
+      <guid isPermaLink="false">urn:srf:article:01a2c20e-a18d-82d1-c55e-5d1105414597</guid>
+      <description><![CDATA[Europa kämpft gegen eine Flut von Kokain aus Südamerika. Die Schmuggler nutzen immer raffiniertere Transportmethoden.]]></description>
+      <pubDate>Fri, 01 Jan 2027 09:50:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Eine relativ ruhige Nacht für die Polizeien der Romandie</title>
+      <link>https://www.20min.ch/fr/story/nuit-du-reveillon-une-nuit-relativement-calme-pour-les-polices-romandes-103695107</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/nuit-du-reveillon-une-nuit-relativement-calme-pour-les-polices-romandes-103695107</guid>
+      <description><![CDATA[Feuerwerk, Böller, Betrunkenenschlägereien und Mülleimerbrände: Der Jahreswechsel brachte für die Ordnungskräfte das gewohnte Mass an Ausschreitungen mit sich.]]></description>
+      <pubDate>Fri, 01 Jan 2027 09:16:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben</title>
+      <link>https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html</link>
+      <guid isPermaLink="false">3c8debfb-0d1b-4dfe-938f-4c2c75837410</guid>
+      <description><![CDATA[Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.]]></description>
+      <pubDate>Fri, 01 Jan 2027 09:10:58 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Europa] Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande</title>
+      <link>https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html</link>
+      <guid isPermaLink="false">68f8de54-0bb0-4d6a-a6cd-cd6f83c02fd1</guid>
+      <description><![CDATA[In den Niederlanden galt erstmals ein umfassendes Verbot für den Verkauf und die Verwendung von Feuerwerkskörpern. Doch viele Menschen deckten sich trotzdem ein. Ein Mann starb.]]></description>
+      <pubDate>Fri, 01 Jan 2027 08:49:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Ausland] Konflikt zwischen USA und Kuba – Trump dringt auf Anwendung von Gesetz aus dem Kalten Krieg</title>
+      <link>https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-trump-dringt-auf-anwendung-von-gesetz-aus-dem-kalten-krieg</link>
+      <guid isPermaLink="false">urn:srf:article:01a2bb7e-bf34-d5a1-e5e3-a415650c48c1</guid>
+      <description><![CDATA[Der US-Präsident dringt auf Ermittlungen gegen alle, denen Verbindungen zur kubanischen Regierung vorgeworfen werden.]]></description>
+      <pubDate>Fri, 01 Jan 2027 07:08:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde</title>
+      <link>https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html</link>
+      <guid isPermaLink="false">7919fa0b-b4f2-458e-a521-45607a909114</guid>
+      <description><![CDATA[In der Nacht zum 1. Januar 2002 wurde in Deutschland und elf weiteren Staaten erstmals Euro-Bargeld ausgegeben. Heute ist die Gemeinschaftswährung nicht mehr wegzudenken. Von Klaus-Rainer Jackisch.]]></description>
+      <pubDate>Fri, 01 Jan 2027 06:42:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Silvesterticker – So feierte die Welt Neujahr</title>
+      <link>https://www.srf.ch/news/schweiz/silvesterticker-so-feierte-die-welt-neujahr</link>
       <guid isPermaLink="false">urn:srf:article:01a2cb9f-4f19-fe21-a791-2fc198c29e5e</guid>
       <description><![CDATA[Nach Europa haben auch amerikanische Staaten ins neue Jahr gefeiert.]]></description>
-      <pubDate>Fri, 01 Jan 2027 04:58:17 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 06:19:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Neu freigegebenes Archiv – Vor 30 Jahren: Die Schweiz auf der aussenpolitischen Achterbahn</title>
+      <link>https://www.srf.ch/news/schweiz/neu-freigegebenes-archiv-vor-30-jahren-die-schweiz-auf-der-aussenpolitischen-achterbahn</link>
+      <guid isPermaLink="false">urn:srf:article:01a2c1c9-ca45-a839-df8b-55cf81f8fbc0</guid>
+      <description><![CDATA[Neu freigegebene Archivdokumente von 1996 beleuchten ein sehr herausforderndes Jahr für die Schweiz.]]></description>
+      <pubDate>Fri, 01 Jan 2027 06:17:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile</title>
+      <link>https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html</link>
+      <guid isPermaLink="false">b9fc35f3-41b4-47ef-ac13-ea85569af51e</guid>
+      <description><![CDATA[Im Handelsstreit mit Kanada will die US-Regierung die Einfuhrzölle auf Autos und Autoteile von bisher 25 auf 35 Prozent erhöhen. Kanadas Premier Carney spricht von einemVerstoß gegen Handelsabkommen und droht Maßnahmen an.]]></description>
+      <pubDate>Fri, 01 Jan 2027 06:02:13 GMT</pubDate>
     </item>
     <item>
       <title>[SRF Schweiz] Jahrestag der Brandkatastrophe – Neujahrsnacht in Crans-Montana im Zeichen des Gedenkens</title>
@@ -81,7 +165,7 @@
       <title>[Tagesschau Europa] Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine</title>
       <link>https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html</link>
       <guid isPermaLink="false">1dd69ed1-091c-4470-8e1c-3ee4c43b393d</guid>
-      <description><![CDATA[Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Mehrere baltische Länder schließen sich aus Solidarität an. Beim Orchester selbst reagiert man irritiert.]]></description>
+      <description><![CDATA[Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Die baltischen Länder schließen sich an. Beim Orchester selbst reagiert man irritiert.]]></description>
       <pubDate>Thu, 31 Dec 2026 16:49:39 GMT</pubDate>
     </item>
     <item>
@@ -99,8 +183,8 @@
       <pubDate>Thu, 31 Dec 2026 16:26:13 GMT</pubDate>
     </item>
     <item>
-      <title>[SRF Schweiz] Windiger Jahreswechsel – Sturmtief «Eric» – was kommt in den nächsten Tagen auf uns zu?</title>
-      <link>https://www.srf.ch/news/schweiz/windiger-jahreswechsel-sturmtief-eric-was-kommt-in-den-naechsten-tagen-auf-uns-zu</link>
+      <title>[SRF Schweiz] Windiger Jahreswechsel – Sturmtief «Eric» – was kommt ab heute auf uns zu?</title>
+      <link>https://www.srf.ch/news/schweiz/windiger-jahreswechsel-sturmtief-eric-was-kommt-ab-heute-auf-uns-zu</link>
       <guid isPermaLink="false">urn:srf:article:01a2cc5b-b141-a029-0735-3d5528a845f0</guid>
       <description><![CDATA[Der Start ins neue Jahr dürfte in vielen Teilen der Schweiz stürmisch ablaufen. Ein Ausblick mit dem SRF-Meteo-Experten.]]></description>
       <pubDate>Thu, 31 Dec 2026 16:13:02 GMT</pubDate>
@@ -176,13 +260,6 @@
       <pubDate>Thu, 31 Dec 2026 12:27:01 GMT</pubDate>
     </item>
     <item>
-      <title>[SRF Ausland] Konflikt zwischen USA und Kuba – CIA: Drohnen waren keine Bedrohung für die USA</title>
-      <link>https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-cia-drohnen-waren-keine-bedrohung-fuer-die-usa</link>
-      <guid isPermaLink="false">urn:srf:article:01a2bb7e-bf34-d5a1-e5e3-a415650c48c1</guid>
-      <description><![CDATA[Ein CIA-Bericht zeigt: Die als Grund für den US-Angriff vorgebrachten Drohnen hätten die USA kaum erreicht.]]></description>
-      <pubDate>Thu, 31 Dec 2026 12:26:34 GMT</pubDate>
-    </item>
-    <item>
       <title>[20 Min Romandie] Im Jahr 2026 hatte die Schweiz zu viel Wärme, zu viel Durst und zu viel Sonne</title>
       <link>https://www.20min.ch/fr/story/bilan-meteo-en-2026-la-suisse-a-eu-trop-chaud-trop-soif-et-trop-de-soleil-103694751</link>
       <guid isPermaLink="false">https://www.20min.ch/fr/story/bilan-meteo-en-2026-la-suisse-a-eu-trop-chaud-trop-soif-et-trop-de-soleil-103694751</guid>
@@ -202,97 +279,6 @@
       <guid isPermaLink="false">urn:srf:article:01a29942-3dae-034a-8233-bdbc9529842e</guid>
       <description><![CDATA[Ab 2027 müssen Flug- und Reiseanbieter angeben, wie viel CO₂ ein Flug verursacht. Das ist schwieriger als gedacht.]]></description>
       <pubDate>Thu, 31 Dec 2026 12:09:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Wirtschaft] Schwer statt spritzig: Wie der Klimawandel den Sekt gefährdet</title>
-      <link>https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html</link>
-      <guid isPermaLink="false">90f126fd-6074-45ad-b338-aad1c537d063</guid>
-      <description><![CDATA[Heiße Sommer werden zum Problem für Sektproduzenten. Wollen sie weiterhin Sekt in der gewohnten Qualität herstellen, müssen sie sich anpassen - im Weinberg und im Keller. Von M. Holzreiter und D. Bartoschek.]]></description>
-      <pubDate>Thu, 31 Dec 2026 11:55:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Europa] Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen</title>
-      <link>https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html</link>
-      <guid isPermaLink="false">2aa8cc85-c6a3-455f-8ff1-e67870d340fe</guid>
-      <description><![CDATA[Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu trat eine weitere Waffenruhe in Kraft.]]></description>
-      <pubDate>Thu, 31 Dec 2026 11:11:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Fall Donzallaz/van de Graaf – Bundesgericht hebt eigenes Urteil wegen Richter-Beziehung auf</title>
-      <link>https://www.srf.ch/news/schweiz/fall-donzallaz-van-de-graaf-bundesgericht-hebt-eigenes-urteil-wegen-richter-beziehung-auf</link>
-      <guid isPermaLink="false">urn:srf:article:01a2cb3a-fb1a-b604-8f97-8ca65d70c3c2</guid>
-      <description><![CDATA[Das Gericht entscheidet über ein weiteres Urteil im Zusammenhang mit der Befangenheit von Beatrice van de Graaf.]]></description>
-      <pubDate>Thu, 31 Dec 2026 11:04:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Jahresrückblick 2026 – Aargau bis Zürich: Diese Geschichten prägten 2026 Ihren Kanton</title>
-      <link>https://www.srf.ch/news/schweiz/jahresrueckblick-2026-aargau-bis-zuerich-diese-geschichten-praegten-2026-ihren-kanton</link>
-      <guid isPermaLink="false">urn:srf:article:01a29cf8-a42b-7d53-ddd8-0bcfedb9e2b2</guid>
-      <description><![CDATA[Crans-Montana, Kerzers, Titlis, Hitzesommer oder Axenstrasse: Hier finden Sie, was 2026 in den Kantonen zu reden gab.]]></description>
-      <pubDate>Thu, 31 Dec 2026 10:49:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>[20 Min Romandie] 139 Franken für den Skipass: Es wird an einem historischen Rekord gekratzt</title>
-      <link>https://www.20min.ch/fr/story/stations-de-skis-suisses-139-francs-le-forfait-on-flirte-avec-un-record-historique-103694726</link>
-      <guid isPermaLink="false">https://www.20min.ch/fr/story/stations-de-skis-suisses-139-francs-le-forfait-on-flirte-avec-un-record-historique-103694726</guid>
-      <description><![CDATA[Bis zu 139 Franken für die Tageskarte, überfüllte Parkplätze und stundenlange Wartezeiten: Die Weihnachtsferien sprengen sämtliche Rekorde.]]></description>
-      <pubDate>Thu, 31 Dec 2026 10:32:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Ausland] Busunglück in der Türkei – Glatteis auf Strasse: Reisebus stürzt Abhang hinunter – 23 Tote</title>
-      <link>https://www.srf.ch/news/international/busunglueck-in-der-tuerkei-glatteis-auf-strasse-reisebus-stuerzt-abhang-hinunter-23-tote</link>
-      <guid isPermaLink="false">urn:srf:article:01a2cad4-5b28-1f7c-54cf-1e77f4c69e64</guid>
-      <description><![CDATA[Bei einem Unfall mit einem Reisebus im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen.]]></description>
-      <pubDate>Thu, 31 Dec 2026 10:09:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Ausland] Im Bassin von Arcachon – Gendarmerie muss Austernfarmen bei Bordeaux schützen</title>
-      <link>https://www.srf.ch/news/international/im-bassin-von-arcachon-gendarmerie-muss-austernfarmen-bei-bordeaux-schuetzen</link>
-      <guid isPermaLink="false">urn:srf:article:01a29e62-b402-9d7e-79d0-a2ada7f52d51</guid>
-      <description><![CDATA[Die Gendarmerie verschärft die Kontrollen auf Austernfarmen. Immer wieder kommt es zu tonnenschweren Diebstählen.]]></description>
-      <pubDate>Thu, 31 Dec 2026 09:29:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Gesellschaft] Ernennung in der Mongolei – Warum ein 11-jähriges Kind für Spannungen mit China sorgt</title>
-      <link>https://www.srf.ch/kultur/gesellschaft-religion/ernennung-in-der-mongolei-warum-ein-11-jaehriges-kind-fuer-spannungen-mit-china-sorgt</link>
-      <guid isPermaLink="false">urn:srf:article:01a2c61b-41c7-60e4-e57f-4479d3ca0dca</guid>
-      <description><![CDATA[Ein Elfjähriger ist neu buddhistisches Oberhaupt der Mongolei. Warum löst seine Ernennung in China Unmut aus?]]></description>
-      <pubDate>Thu, 31 Dec 2026 08:59:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>[20 Min Romandie] Ein Kontrolleur heftig angegriffen und auf die Gleise gestossen</title>
-      <link>https://www.20min.ch/fr/story/morat-fr-un-controleur-agresse-et-pousse-sur-les-voies-103694666</link>
-      <guid isPermaLink="false">https://www.20min.ch/fr/story/morat-fr-un-controleur-agresse-et-pousse-sur-les-voies-103694666</guid>
-      <description><![CDATA[Ein Mann hat einen Kontrolleur auf die Schienen gestossen, um einer Kontrolle zu entkommen. Der etwa 30-Jährige wurde verletzt, ins Hospital gebracht und operiert. Der mutmassliche Angreifer ist auf der Flucht.]]></description>
-      <pubDate>Thu, 31 Dec 2026 08:32:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>[20 Min Romandie] Ein Kellerbrand löst die Frustration der Mieter aus</title>
-      <link>https://www.20min.ch/fr/story/lausanne-un-incendie-de-cave-declenche-le-ras-le-bol-des-locataires-103694643</link>
-      <guid isPermaLink="false">https://www.20min.ch/fr/story/lausanne-un-incendie-de-cave-declenche-le-ras-le-bol-des-locataires-103694643</guid>
-      <description><![CDATA[Eindringende Drogensüchtige in Wohnhäusern der Innenstadt bereiten den Bewohnern Sorgen. Die Verwaltungen fordern eine nachhaltige Antwort, die über die Verstärkung der Zugänge hinausgeht.]]></description>
-      <pubDate>Thu, 31 Dec 2026 07:34:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Journal de Morges] Das Jahr 2026 in 26 Buchstaben (V bis X)</title>
-      <link>https://journaldemorges.ch/actualite/societe/lannee-2026-en-26-lettres-v-a-x/</link>
-      <guid isPermaLink="false">https://journaldemorges.ch/actualite/societe/lannee-2026-en-26-lettres-v-a-x/</guid>
-      <description><![CDATA[Das A bis Z des Jahres 2026 vom gesamten Team des Journal de Morges, von Journalisten über Korrespondenten und Werbeverantwortliche bis hin zu Fotografen und dem Direktor…]]></description>
-      <pubDate>Thu, 31 Dec 2026 07:30:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Jahresausblick – Internationales Genf: Was 2027 auf dem Spiel steht</title>
-      <link>https://www.srf.ch/news/dialog/jahresausblick-internationales-genf-was-2027-auf-dem-spiel-steht</link>
-      <guid isPermaLink="false">urn:srf:article:01a2c213-a2df-4308-38a2-fea03d14a64f</guid>
-      <description><![CDATA[UNO-Reformen, Führungswechsel und KI-Diplomatie machen 2027 zu einem entscheidenden Jahr für das Internationale Genf.]]></description>
-      <pubDate>Thu, 31 Dec 2026 07:07:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Knaller und Raketen – Feuerwerksinitiative: Drohendes Verbot kurbelt Verkauf an</title>
-      <link>https://www.srf.ch/news/schweiz/knaller-und-raketen-feuerwerksinitiative-drohendes-verbot-kurbelt-verkauf-an</link>
-      <guid isPermaLink="false">urn:srf:article:01a2c60d-ad80-9db0-5a29-0d02b94591f5</guid>
-      <description><![CDATA[Im November hat das Stimmvolk Ja gesagt zum Verbot von lautem Feuerwerk. Das Silvestergeschäft trübt dies kaum.]]></description>
-      <pubDate>Thu, 31 Dec 2026 05:54:44 GMT</pubDate>
     </item>
   </channel>
 </rss>
