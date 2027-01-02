@@ -5,21 +5,98 @@
     <link>https://script.google.com/macros/s/AKfycbz6SvTID90HKEdEWHahliKtZZxXUkzuV6VOIh6OltxPFDQJ-GQH/exec</link>
     <description>KI-gefilterter Newsfeed aus dem Google Sheet Schweiz</description>
     <language>de</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:30:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:58:38 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
-      <title>[SRF Ausland] Luftangriffe auf den Iran – USA und Israel haben den Iran angegriffen – das ist bekannt</title>
-      <link>https://www.srf.ch/news/international/luftangriffe-auf-den-iran-usa-und-israel-haben-den-iran-angegriffen-das-ist-bekannt</link>
+      <title>[20 Min Romandie] Der Flugverkehr wegen eines technischen Zwischenfalls gestört</title>
+      <link>https://www.20min.ch/fr/story/aeroport-de-geneve-le-trafic-aerien-perturbe-en-raison-d-un-incident-technique-103695525</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/aeroport-de-geneve-le-trafic-aerien-perturbe-en-raison-d-un-incident-technique-103695525</guid>
+      <description><![CDATA[Technische Probleme betreffen mehrere Funkfrequenzen, sowohl am Flughafen als auch im Flugverkehrskontrollzentrum von Genf.]]></description>
+      <pubDate>Sat, 02 Jan 2027 11:38:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Böenspitzen von über 160 km/h – Sturm «Eric» verursacht Stromausfälle und hunderte Einsätze</title>
+      <link>https://www.srf.ch/news/schweiz/boeenspitzen-von-ueber-160-km-h-sturm-eric-verursacht-stromausfaelle-und-hunderte-einsaetze</link>
+      <guid isPermaLink="false">urn:srf:article:01a2d194-91d2-4a28-2af6-e3c5f72f2807</guid>
+      <description><![CDATA[Der Wintersturm «Eric» hat am Neujahrstag und in der Nacht auf Samstag in zahlreichen Kantonen gewütet. Die Übersicht.]]></description>
+      <pubDate>Sat, 02 Jan 2027 10:49:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Ausland] Luftangriffe auf den Iran – USA und Israel greifen Iran an – das ist bekannt</title>
+      <link>https://www.srf.ch/news/international/luftangriffe-auf-den-iran-usa-und-israel-greifen-iran-an-das-ist-bekannt</link>
       <guid isPermaLink="false">urn:srf:article:01a2d3ff-191f-039e-a28d-0a80858e3ae0</guid>
       <description><![CDATA[Die USA und Israel haben in der Nacht auf Samstag Ziele im Iran angegriffen. Der Iran reagiert mit Vergeltungsangriffen.]]></description>
-      <pubDate>Sat, 02 Jan 2027 05:10:17 GMT</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:38:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Preisdeckel statt "Tankrabatt" - Koalitionspolitiker dämpfen Erwartungen</title>
+      <link>https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html</link>
+      <guid isPermaLink="false">3ceef938-fb6b-4e52-9853-df9b7234e69f</guid>
+      <description><![CDATA[Der "Tankrabatt" ist Geschichte, stattdessen kommt am 6. Januar der Spritpreisdeckel. Aber Koalitionspolitiker warnen schon, Autofahrer sollten sich aber nicht zu viele Hoffnungen machen.]]></description>
+      <pubDate>Sat, 02 Jan 2027 09:05:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Ein Auto ist frontal in eine Mauer gefahren</title>
+      <link>https://www.20min.ch/fr/story/lausanne-une-voiture-a-frontalement-percute-un-mur-103695416</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/lausanne-une-voiture-a-frontalement-percute-un-mur-103695416</guid>
+      <description><![CDATA[Ein Verkehrsunfall hat sich am Samstagmorgen im Sektor La Sallaz ereignet. Die Polizei hat noch keine Bilanz mitgeteilt.]]></description>
+      <pubDate>Sat, 02 Jan 2027 08:48:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Wissen] Notfall auf der Skipiste – Wenn jede Minute zählt: Unterwegs mit der Pistenrettung in Davos</title>
+      <link>https://www.srf.ch/wissen/gesundheit/notfall-auf-der-skipiste-wenn-jede-minute-zaehlt-unterwegs-mit-der-pistenrettung-in-davos</link>
+      <guid isPermaLink="false">urn:srf:article:01a2bc90-d1b1-a86b-22b7-da9cc70369fa</guid>
+      <description><![CDATA[Notfallmedizin am Berg: Auf den Skipisten müssen die Rettungsteams schnell handeln und einen kühlen Kopf bewahren.]]></description>
+      <pubDate>Sat, 02 Jan 2027 08:29:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?</title>
+      <link>https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html</link>
+      <guid isPermaLink="false">48ba4ac3-c2fa-4501-b6ce-d84e419143d7</guid>
+      <description><![CDATA[Bundeswirtschaftsministerin Reiche will Deutschland bis 2030 zum führenden KI-Standort machen. Während die Branche auf Wachstum hofft, debattieren Fachleute über eine mögliche Automatisierungs- und Robotersteuer. Von Laura Bisch.]]></description>
+      <pubDate>Sat, 02 Jan 2027 07:59:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Wirtschaft] Altersarmut bedroht Millionen ältere Menschen in der Türkei</title>
+      <link>https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html</link>
+      <guid isPermaLink="false">a00d418d-ee83-43f2-be9a-407ce040aa5b</guid>
+      <description><![CDATA[Mehr als zwei Millionen ältere Menschen in der Türkei sind von Armut oder sozialer Ausgrenzung bedroht. Die Rente reicht oft nicht für die Grundbedürfnisse. Von Gabriele Dunkel und Yasemin Öymen.]]></description>
+      <pubDate>Sat, 02 Jan 2027 07:02:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Tagesschau Europa] Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU</title>
+      <link>https://www.tagesschau.de/ausland/europa/frankreich-wahljahr-deutschland-eu-100.html</link>
+      <guid isPermaLink="false">cc600b2e-c074-4d7c-a423-2b83839fd91e</guid>
+      <description><![CDATA[Wenn Frankreich im Frühjahr einen neuen Präsidenten wählt, müssen sich Deutschland und die EU auf schwierige Zeiten einstellen. Die führenden Kandidaten Le Pen und Mélenchon setzen auf strikte Distanz zu Berlin und Brüssel. Von J. Borutta.]]></description>
+      <pubDate>Sat, 02 Jan 2027 06:19:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Solidarität unter Gemeinden – Hallenbäder sind teuer – gemeinsam gehts besser</title>
+      <link>https://www.srf.ch/news/schweiz/solidaritaet-unter-gemeinden-hallenbaeder-sind-teuer-gemeinsam-gehts-besser</link>
+      <guid isPermaLink="false">urn:srf:article:01a2c0f4-1892-b889-e494-f54768335aeb</guid>
+      <description><![CDATA[Nicht jede Gemeinde kann sich Millionen für ein Hallenbad leisten. Beim Nachbarn mitzahlen kann helfen.]]></description>
+      <pubDate>Sat, 02 Jan 2027 06:10:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>[20 Min Romandie] Personen nach Entdeckung illegaler Zimmer umgebracht beziehungsweise umquartiert</title>
+      <link>https://www.20min.ch/fr/story/hotel-vaudois-des-personnes-relogees-apres-la-decouverte-de-chambres-illegales-103694116</link>
+      <guid isPermaLink="false">https://www.20min.ch/fr/story/hotel-vaudois-des-personnes-relogees-apres-la-decouverte-de-chambres-illegales-103694116</guid>
+      <description><![CDATA[Eine waadtländische Gemeinde hat die sofortige Schliessung von zehn Zimmern eines Hotels angeordnet. Es beherbergte Sozialhilfeempfänger unter fragwürdigen Sicherheitsbedingungen.]]></description>
+      <pubDate>Sat, 02 Jan 2027 06:07:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>[SRF Schweiz] Phosphor und kaum Sauerstoff – Der Zugersee soll belüftet werden – die Umsetzung stockt</title>
+      <link>https://www.srf.ch/news/schweiz/phosphor-und-kaum-sauerstoff-der-zugersee-soll-belueftet-werden-die-umsetzung-stockt</link>
+      <guid isPermaLink="false">urn:srf:article:01a2c624-1cdc-580f-00c3-6ff64292e842</guid>
+      <description><![CDATA[Dem Zugersee geht es schlecht. Eine künstliche Seebelüftung soll Abhilfe schaffen.]]></description>
+      <pubDate>Sat, 02 Jan 2027 06:00:05 GMT</pubDate>
     </item>
     <item>
       <title>[Tagesschau Europa] Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst</title>
       <link>https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html</link>
       <guid isPermaLink="false">3efab329-69f3-4301-8a65-f65e511fab20</guid>
       <description><![CDATA[Die Feuerpause war brüchig - seit heute Nacht ist die Waffenruhe zwischen Russland und der Ukraine auch offiziell beendet. Die ukrainische Flugabwehr löste umgehend Raketenalarm aus.]]></description>
-      <pubDate>Sat, 02 Jan 2027 04:54:28 GMT</pubDate>
+      <pubDate>Sat, 02 Jan 2027 05:47:44 GMT</pubDate>
     </item>
     <item>
       <title>[Morges Presse] Ein Leitfaden und ein Projektaufruf für eine inklusivere Kultur in Morges</title>
@@ -27,13 +104,6 @@
       <guid isPermaLink="false">https://www.morges.ch/espace-presse/un-guide-et-un-appel-a-projets-pour-une-culture-morgienne-plus-inclusive-213730</guid>
       <description><![CDATA[02.09.2026]]></description>
       <pubDate>Sat, 02 Jan 2027 03:03:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Erste Böenspitzen von 150 km/h – Sturmtief «Eric»: Strassensperrungen und Stromausfälle</title>
-      <link>https://www.srf.ch/news/schweiz/erste-boeenspitzen-von-150-km-h-sturmtief-eric-strassensperrungen-und-stromausfaelle</link>
-      <guid isPermaLink="false">urn:srf:article:01a2d194-91d2-4a28-2af6-e3c5f72f2807</guid>
-      <description><![CDATA[Der Wintersturm bringt einen turbulenten Jahresstart. Mehrere Kantone raten, offenes Gelände und den Wald zu meiden.]]></description>
-      <pubDate>Fri, 01 Jan 2027 21:04:17 GMT</pubDate>
     </item>
     <item>
       <title>[SRF Ausland] Konflikt zwischen USA und Kuba – US-Geheimdienste: Kuba baute Drohnenkapazitäten aus</title>
@@ -118,90 +188,6 @@
       <guid isPermaLink="false">5f265494-fbde-4278-ba95-5712a663d2df</guid>
       <description><![CDATA[Frieden bleibt das Leitmotiv von Leo XIV.: Bei einer Messe im Petersdom appelliert der Papst, die Spaltung in einer konfliktreichen Welt zu überwinden. Mahnende Worte findet er erneut zum technologischen Fortschritt.]]></description>
       <pubDate>Fri, 01 Jan 2027 12:14:58 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Neues Namensrecht ab 2027 – Der Doppelname ist zurück – bringt er nun Gleichstellung?</title>
-      <link>https://www.srf.ch/radio-srf-1/mundart/neues-namensrecht-ab-2027-der-doppelname-ist-zurueck-bringt-er-nun-gleichstellung</link>
-      <guid isPermaLink="false">urn:srf:article:01a2c771-db1d-ddc0-c4ea-d80ad3f64ff1</guid>
-      <description><![CDATA[Nach der Abschaffung vor 14 Jahren ist der Doppelname wieder möglich. Wie werden sich Ehepaare künftig nennen?]]></description>
-      <pubDate>Fri, 01 Jan 2027 10:50:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>[20 Min Romandie] Der Schnee spielt auf den Strassen des Kantons Streiche</title>
-      <link>https://www.20min.ch/fr/story/fribourg-la-neige-joue-des-mauvais-tours-sur-les-routes-du-canton-103695133</link>
-      <guid isPermaLink="false">https://www.20min.ch/fr/story/fribourg-la-neige-joue-des-mauvais-tours-sur-les-routes-du-canton-103695133</guid>
-      <description><![CDATA[Ein Fussgänger und ein Rollerfahrer bekamen den Schneefall auf den Strassen des Kantons beim Jahreswechsel zu spüren. Die Polizei erinnert an die zu ergreifenden Massnahmen.]]></description>
-      <pubDate>Fri, 01 Jan 2027 10:27:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Ausland] Beliebte illegale Droge – Warum immer mehr Kokain nach Europa gelangt</title>
-      <link>https://www.srf.ch/news/dialog/beliebte-illegale-droge-warum-immer-mehr-kokain-nach-europa-gelangt</link>
-      <guid isPermaLink="false">urn:srf:article:01a2c20e-a18d-82d1-c55e-5d1105414597</guid>
-      <description><![CDATA[Europa kämpft gegen eine Flut von Kokain aus Südamerika. Die Schmuggler nutzen immer raffiniertere Transportmethoden.]]></description>
-      <pubDate>Fri, 01 Jan 2027 09:50:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>[20 Min Romandie] Eine relativ ruhige Nacht für die Polizeien der Romandie</title>
-      <link>https://www.20min.ch/fr/story/nuit-du-reveillon-une-nuit-relativement-calme-pour-les-polices-romandes-103695107</link>
-      <guid isPermaLink="false">https://www.20min.ch/fr/story/nuit-du-reveillon-une-nuit-relativement-calme-pour-les-polices-romandes-103695107</guid>
-      <description><![CDATA[Feuerwerk, Böller, Betrunkenenschlägereien und Mülleimerbrände: Der Jahreswechsel brachte für die Ordnungskräfte das gewohnte Mass an Ausschreitungen mit sich.]]></description>
-      <pubDate>Fri, 01 Jan 2027 09:16:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Wirtschaft] Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben</title>
-      <link>https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html</link>
-      <guid isPermaLink="false">3c8debfb-0d1b-4dfe-938f-4c2c75837410</guid>
-      <description><![CDATA[Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.]]></description>
-      <pubDate>Fri, 01 Jan 2027 09:10:58 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Journal de Morges] All das Glück der Welt für 2027</title>
-      <link>https://journaldemorges.ch/opinions/tout-le-bonheur-du-monde-pour-2027/</link>
-      <guid isPermaLink="false">https://journaldemorges.ch/opinions/tout-le-bonheur-du-monde-pour-2027/</guid>
-      <description><![CDATA[Unser Chefredakteur Cédric Jotterand blickt diese Woche auf das vergangene Jahr zurück, das auf Ebene der schlechten Nachrichten anstrengend war, was unsere Zeitung auf ihre Weise ein wenig abzumildern versucht.]]></description>
-      <pubDate>Fri, 01 Jan 2027 09:00:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Europa] Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande</title>
-      <link>https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html</link>
-      <guid isPermaLink="false">68f8de54-0bb0-4d6a-a6cd-cd6f83c02fd1</guid>
-      <description><![CDATA[In den Niederlanden galt erstmals ein umfassendes Verbot für den Verkauf und die Verwendung von Feuerwerkskörpern. Doch viele Menschen deckten sich trotzdem ein. Ein Mann starb.]]></description>
-      <pubDate>Fri, 01 Jan 2027 08:49:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Europa] Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas</title>
-      <link>https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html</link>
-      <guid isPermaLink="false">4a5cbbd9-14fb-4bc9-bbb9-7ba38915de79</guid>
-      <description><![CDATA[Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.]]></description>
-      <pubDate>Fri, 01 Jan 2027 08:26:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Wirtschaft] Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde</title>
-      <link>https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html</link>
-      <guid isPermaLink="false">7919fa0b-b4f2-458e-a521-45607a909114</guid>
-      <description><![CDATA[In der Nacht zum 1. Januar 2002 wurde in Deutschland und elf weiteren Staaten erstmals Euro-Bargeld ausgegeben. Heute ist die Gemeinschaftswährung nicht mehr wegzudenken. Von Klaus-Rainer Jackisch.]]></description>
-      <pubDate>Fri, 01 Jan 2027 06:42:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Silvesterticker – So feierte die Welt Neujahr</title>
-      <link>https://www.srf.ch/news/schweiz/silvesterticker-so-feierte-die-welt-neujahr</link>
-      <guid isPermaLink="false">urn:srf:article:01a2cb9f-4f19-fe21-a791-2fc198c29e5e</guid>
-      <description><![CDATA[Nach Europa haben auch amerikanische Staaten ins neue Jahr gefeiert.]]></description>
-      <pubDate>Fri, 01 Jan 2027 06:19:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>[SRF Schweiz] Neu freigegebenes Archiv – Vor 30 Jahren: Die Schweiz auf der aussenpolitischen Achterbahn</title>
-      <link>https://www.srf.ch/news/schweiz/neu-freigegebenes-archiv-vor-30-jahren-die-schweiz-auf-der-aussenpolitischen-achterbahn</link>
-      <guid isPermaLink="false">urn:srf:article:01a2c1c9-ca45-a839-df8b-55cf81f8fbc0</guid>
-      <description><![CDATA[Neu freigegebene Archivdokumente von 1996 beleuchten ein sehr herausforderndes Jahr für die Schweiz.]]></description>
-      <pubDate>Fri, 01 Jan 2027 06:17:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Tagesschau Wirtschaft] USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile</title>
-      <link>https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html</link>
-      <guid isPermaLink="false">b9fc35f3-41b4-47ef-ac13-ea85569af51e</guid>
-      <description><![CDATA[Im Handelsstreit mit Kanada will die US-Regierung die Einfuhrzölle auf Autos und Autoteile von bisher 25 auf 35 Prozent erhöhen. Kanadas Premier Carney spricht von einemVerstoß gegen Handelsabkommen und droht Maßnahmen an.]]></description>
-      <pubDate>Fri, 01 Jan 2027 06:02:13 GMT</pubDate>
     </item>
   </channel>
 </rss>
